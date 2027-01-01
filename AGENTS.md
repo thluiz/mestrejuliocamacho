@@ -31,13 +31,14 @@ The first four-digit year in a paragraph becomes its marker, so write "Em 2023, 
 
 **Centers:** the `centers` list. The page, the contact form and the contact emails all read from it, in this order.
 
-- `id`, `name`, `place` and `about` are required. `button` is `visit`, `online` or `previsit`.
-- `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone`, `photo` and `link` (`label` and `url`, shown next to the button) are optional. Leave a field out when there is no data.
+- `id`, `name`, `place` and `about` are required. `button` is `visit`, `online` or `contact`.
+- `name` is the short name, used in sentences, the form and the contact page. The title adds `place` to it: "Centro de Transmissão Porto, Norte, Portugal".
+- `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone`, `photo`, `subtitle` and `link` (`label` and `url`, shown next to the subtitle) are optional. Leave a field out when there is no data.
 - `address` is a text, or a list when the center has more than one. The map link uses `mapQuery`, or the first address.
 - `photo` is the file name without `.jpg`.
 - A closed center: remove the whole entry from both files.
 
-The phones under "Contato direto" are in `directPhones`. The contact form and the WhatsApp buttons use `whatsapp` in `src/lib/site.ts`. `centerWhatsapp`, next to it, gives the button of a center another number, by center `id`; remove the entry to go back to the general one.
+The `phone` of a center is also its WhatsApp: the button and the contact form send the message to it. `whatsapp` in `src/lib/site.ts` is the general number, used when a center has no phone. The phones under "Contato direto" are in `directPhones`.
 
 **Genealogy:** `genealogy.generations`. Portraits are mapped in `generationPhotos`, in `src/lib/site.ts`.
 
@@ -73,13 +74,10 @@ Commit messages in English, with no `Co-Authored-By` line.
 
 Texts come from the former site, written in 2020. Update these only with an answer from a person, then remove the line:
 
-- Sarasota (formerly Miami): director, phone and the text about the center.
+- Sarasota (formerly Miami): director and the text about the center.
 - Porto: the text about the center.
 - The sentence "O Centro de Transmissão X atende o público geral, ..." of the centers.
 - Whether "Núcleo" / "Nucleus" changes in the historical texts too.
-- The English name of Sarasota, "Immersions in Kung Fu Life", is our translation.
+- The English names of the centers ("Porto Branch, Norte, Portugal") and the subtitle "Immersions in Kung Fu Life".
 - Timelines end in 2020.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
-- "Four transmission centers" (`home[0]`).
-- Whether the (786) number uses WhatsApp.
-- Whether the Sarasota button keeps the number in Brazil (`centerWhatsapp` in `src/lib/site.ts`).

@@ -115,6 +115,7 @@ figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--soft); }
 .center dl, .stack dl { display: grid; grid-template-columns: auto 1fr; gap: 10px 22px; margin: 24px 0 28px; }
 dt { color: var(--soft); }
 dd { margin: 0; overflow-wrap: anywhere; }
+.center .sub { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; margin-top: -0.4em; }
 .center.solo { grid-template-columns: 1fr; }
 
 form { display: grid; gap: 8px; max-width: 520px; margin-top: 28px; }

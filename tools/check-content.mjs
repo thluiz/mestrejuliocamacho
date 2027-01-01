@@ -40,7 +40,7 @@ if (new Set(ids(pt)).size !== pt.centers.length) fail("centers: duplicated id");
 for (const [lang, d] of [["pt", pt], ["en", en]]) {
   for (const c of d.centers) {
     for (const key of ["id", "name", "place", "about"]) if (!c[key]?.length) fail(`centers ${c.id} (${lang}): missing ${key}`);
-    if (!["visit", "online", "previsit"].includes(c.button)) fail(`centers ${c.id} (${lang}): invalid button "${c.button}"`);
+    if (!["visit", "online", "contact"].includes(c.button)) fail(`centers ${c.id} (${lang}): invalid button "${c.button}"`);
     if (c.photo && !existsSync(`src/assets/photos/${c.photo}.jpg`)) fail(`centers ${c.id} (${lang}): photo ${c.photo}.jpg not found`);
   }
 }

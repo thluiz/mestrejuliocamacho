@@ -202,20 +202,21 @@
       "directorLabel": "Diretor de Centro",
       "email": "portugal@juliocamacho.org",
       "phone": "+351 937 643 301",
-      "place": "Porto - Portugal",
+      "place": "Norte, Portugal",
       "button": "visit"
     },
     {
       "id": "sarasota",
-      "name": "Centro de Transmissão Sarasota - Imersões na Vida Kung Fu",
+      "name": "Centro de Transmissão Sarasota",
+      "subtitle": "Imersões na Vida Kung Fu",
       "about": [
         "O Centro de Transmissão Sarasota atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "director": "Mestre Sênior Julio Camacho",
       "directorLabel": "Diretor de Centro",
       "phone": "+1 (786) 857-1608",
-      "place": "Sarasota - Flórida",
-      "button": "previsit",
+      "place": "Flórida, USA",
+      "button": "contact",
       "link": {
         "label": "Conheça as imersões",
         "url": "https://viagens.juliocamacho.org/search/label/Imers%C3%A3o"

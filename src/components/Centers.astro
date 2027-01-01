@@ -1,9 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import Photo from "./Photo.astro";
-import { centerWhatsapp, centersOf, telLink, ui, waLink, type Lang } from "../lib/site";
+import { centerWhatsapp, centersOf, fullName, telLink, ui, waLink, type Lang } from "../lib/site";
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
+const buttons = { visit: t.visit, online: t.online, contact: t.getInTouch };
 const centers = centersOf(lang).map((c) => ({ ...c, addresses: [c.address ?? []].flat() }));
 ---
 <Base lang={lang} page="centers" title={t.nav.centers}>
@@ -11,8 +12,9 @@ const centers = centersOf(lang).map((c) => ({ ...c, addresses: [c.address ?? []]
   {centers.map((c, i) => (
     <section class:list={["band split center", { flip: i % 2, solo: !c.photo }]} id={c.id}>
       <div>
-        <span class="gen">{c.place}</span>
-        <h2>{c.name}</h2>
+        {c.button === "online" && <span class="gen">{c.place}</span>}
+        <h2>{fullName(c)}</h2>
+        {(c.subtitle || c.link) && <p class="sub">{c.subtitle && <strong>{c.subtitle}</strong>}{c.link && <a class="link" href={c.link.url} rel="noopener">{c.link.label}</a>}</p>}
         {c.about.map((p) => <p>{p}</p>)}
         <dl>
           {c.addresses.length > 0 && <><dt>{t.address}</dt><dd>{c.addresses.map((a) => <>{a}<br /></>)}<a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery ?? c.addresses[0])}`} rel="noopener">{t.map}</a></dd></>}
@@ -20,10 +22,7 @@ const centers = centersOf(lang).map((c) => ({ ...c, addresses: [c.address ?? []]
           {c.email && <><dt>{t.email}</dt><dd><a href={`mailto:${c.email}`}>{c.email}</a></dd></>}
           {c.phone && <><dt>{t.phone}</dt><dd><a href={telLink(c.phone)}>{c.phone}</a></dd></>}
         </dl>
-        <div class="acts">
-          <a class="btn" href={waLink(t.helloUnit(c.name), centerWhatsapp[c.id])} rel="noopener">{t[c.button]}</a>
-          {c.link && <a class="link" href={c.link.url} rel="noopener">{c.link.label}</a>}
-        </div>
+        <a class="btn" href={waLink(t.helloUnit(c.name), centerWhatsapp(c))} rel="noopener">{buttons[c.button]}</a>
       </div>
       {c.photo && <Photo name={c.photo} alt={c.name} />}
     </section>

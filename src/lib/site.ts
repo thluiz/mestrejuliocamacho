@@ -7,9 +7,10 @@ export type PageKey = "home" | "about" | "vingtsun" | "genealogy" | "family" | "
 export type Center = {
   id: string;
   name: string;
+  subtitle?: string;
   place: string;
   about: string[];
-  button: "visit" | "online" | "previsit";
+  button: "visit" | "online" | "contact";
   photo?: string;
   address?: string | string[];
   mapQuery?: string;
@@ -21,6 +22,9 @@ export type Center = {
 };
 
 export const content = { pt, en };
+// Title of a center: short name plus location. The online unit has no location to add.
+// Non-breaking spaces keep "Rio de Janeiro" on one line.
+export const fullName = (c: Center) => (c.button === "online" ? c.name : `${c.name}, ${c.place.replace(/(?<!,) /g, "\u00a0")}`);
 export const centersOf = (lang: Lang) => content[lang].centers as Center[];
 
 export const paths: Record<Lang, Record<PageKey, string>> = {
@@ -44,9 +48,10 @@ export const paths: Record<Lang, Record<PageKey, string>> = {
   },
 };
 
+// General number, for when there is no center or the center has no phone.
 export const whatsapp = "351937643301";
-// Centers whose button uses another number, by center id.
-export const centerWhatsapp: Record<string, string> = { barra: "5521999636988", sarasota: "5521999636988" };
+// The phone of a center is also its WhatsApp, in the button and in the form.
+export const centerWhatsapp = (c: Center) => c.phone?.replace(/\D/g, "") || whatsapp;
 export const social = {
   Instagram: "https://www.instagram.com/myvtmi.im/",
   Facebook: "https://www.facebook.com/myvtmi.im",
@@ -64,7 +69,7 @@ export const ui = {
     kungFuMeaning: "“Aquele que honra os ancestrais.” Uma das interpretações do Nome Kung Fu de Julio Camacho.",
     visit: "Agende uma visita",
     online: "Agende uma aula online",
-    previsit: "Pré-agende uma visita",
+    getInTouch: "Entre em contato",
     readBio: "Conheça a trajetória",
     lineage: "A genealogia da Linhagem Moy Yat",
     lineageAll: "Ver as onze gerações",
@@ -130,7 +135,7 @@ export const ui = {
     kungFuMeaning: "“The one that honors the ancestors.” One of the interpretations of Julio Camacho’s Kung Fu Name.",
     visit: "Schedule a visit",
     online: "Schedule an online class",
-    previsit: "Pre-schedule a visit",
+    getInTouch: "Get in touch",
     readBio: "Read his story",
     lineage: "The genealogy of the Moy Yat Lineage",
     lineageAll: "See all eleven generations",
@@ -197,5 +202,5 @@ export function photo(name: string): ImageMetadata {
 }
 export const seal = (n: number) => sealFiles[`../assets/seals/${n}.webp`]?.default;
 export const generationPhotos: Record<number, string> = { 8: "ip-man", 9: "moy-yat", 10: "leo-imamura", 11: "portrait-formal" };
-export const waLink = (text: string, number = whatsapp) => `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+export const waLink = (text: string, number: string) => `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
 export const telLink = (phone: string) => `tel:${phone.replace(/[^+\d]/g, "")}`;

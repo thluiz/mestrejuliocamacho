@@ -202,20 +202,21 @@
       "directorLabel": "Nucleus Director",
       "email": "portugal@juliocamacho.org",
       "phone": "+351 937 643 301",
-      "place": "Porto - Portugal",
+      "place": "Norte, Portugal",
       "button": "visit"
     },
     {
       "id": "sarasota",
-      "name": "Sarasota Branch - Immersions in Kung Fu Life",
+      "name": "Sarasota Branch",
+      "subtitle": "Immersions in Kung Fu Life",
       "about": [
         "The Sarasota Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
       "director": "Senior Master Julio Camacho",
       "directorLabel": "Nucleus Director",
       "phone": "+1 (786) 857-1608",
-      "place": "Sarasota - Florida",
-      "button": "previsit",
+      "place": "Florida, USA",
+      "button": "contact",
       "link": {
         "label": "See the immersions",
         "url": "https://viagens.juliocamacho.org/search/label/Imers%C3%A3o"
