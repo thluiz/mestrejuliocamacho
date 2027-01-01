@@ -6,7 +6,7 @@
         "Mestre Julio Camacho é Mestre Sênior pela Moy Yat Ving Tsun Martial Intelligence e pela International Moy Yat Ving Tsun Federation, duas das mais respeitadas organizações do mundo na transmissão e preservação do Sistema Ving Tsun.",
         "Dedicou-se às artes marciais por mais de 30 anos, sendo 28 anos dedicados somente ao Sistema Ving Tsun. Integrou o primeiro grupo de Mestres Qualificados da 11ª Geração na América Latina em 2003, e depois, em 2014, do primeiro grupo de Mestres Seniores titulados em todo o território brasileiro.",
         "Entre 2006 e 2012, fez diversas viagens à China, compondo comitivas da Moy Yat Ving Tsun International Federation e representando o Brasil e o Clã Moy Yat Sang. Os registros, pesquisas e entrevistas dessa viagem trouxeram grande contribuição para a transmissão do Ving Tsun em continente americano.",
-        "É o primeiro líder de uma Família Kung Fu no Rio de Janeiro a expandir sua família para mais de uma localidade, totalizando quatro centros de transmissão diretamente sob sua tutela.",
+        "É o primeiro líder de uma Família Kung Fu no Rio de Janeiro a expandir sua família para mais de uma localidade, totalizando cinco centros de transmissão diretamente sob sua tutela.",
         "Em 2020, Mestre Julio Camacho se muda para Florida, Estados Unidos, trazendo o Kung Fu do Grande Clã Moy Yat Sang, Família Kung Fu de seu mestre, de volta para o país."
       ]
     },
@@ -179,7 +179,7 @@
         "Situado na Zona Oeste do Rio de Janeiro, o Centro de Transmissão Barra da Tijuca é a Sede do Clã Moy Jo Lei Ou e atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "address": "Blue Sky, na Av. das Américas, 2300, Bloco B – Sala 318, Barra da Tijuca",
-      "director": "Guilherme de Farias",
+      "director": "Guilherme Farias",
       "directorLabel": "Diretor de Centro",
       "email": "contato@juliocamacho.org",
       "phone": "+55 (21) 99963-6988",
@@ -187,6 +187,28 @@
       "button": "visit",
       "photo": "barra",
       "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro"
+    },
+    {
+      "id": "meier",
+      "name": "Centro de Transmissão Méier",
+      "shortName": "Méier",
+      "about": [
+        "O Centro de Transmissão Méier é da Família Moy Ke Yeuk, vinculada ao Instituto Julio Camacho, e atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+      ],
+      "address": "R. Dias da Cruz, 148 – Sala 303, Méier",
+      "mapQuery": "R. Dias da Cruz, 148, Méier, Rio de Janeiro",
+      "family": {
+        "name": "Moy Ke Yeuk",
+        "chinese": "梅騎鑰"
+      },
+      "director": "Cristiano Goldman",
+      "directorLabel": "Diretor de Centro",
+      "email": "meier@juliocamacho.org",
+      "phone": "+55 (21) 99963-6988",
+      "place": "Rio de Janeiro, Brasil",
+      "button": "visit",
+      "photo": "meier",
+      "photoAlt": "Prática de Ving Tsun, a placa da família sob os carimbos dos ancestrais e um retrato no Centro de Transmissão Méier"
     },
     {
       "id": "porto",
@@ -201,6 +223,10 @@
         "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal"
       ],
       "mapQuery": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
+      "family": {
+        "name": "Moy Chi Yau Si",
+        "chinese": "梅知友士"
+      },
       "director": "Thiago Silva",
       "directorLabel": "Diretor de Centro",
       "email": "portugal@juliocamacho.org",

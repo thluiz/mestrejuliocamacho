@@ -83,7 +83,7 @@ a { color: var(--accent); text-underline-offset: 0.2em; }
 .split.flip > :first-child { order: 2; }
 figure { margin: 0; }
 .split > figure img { width: 100%; max-height: 640px; object-fit: cover; object-position: 50% 25%; }
-#sarasota > figure img { width: min(100%, 516px); margin-left: auto; } /* portrait photo: 640 px high at most, without cropping */
+#sarasota > figure img { width: min(100%, 516px); } /* portrait photo: 640 px high at most, without cropping */
 figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--soft); }
 .title h1 { max-width: 18ch; }
 .band.title:not(.split) { padding-bottom: 0; }
@@ -151,7 +151,6 @@ form .btn { justify-self: start; margin-top: 16px; }
   .center dl { column-gap: 12px; }
   .split > figure img { max-height: 460px; }
   #porto > figure img { max-height: none; } /* the whole composition */
-  #sarasota > figure img { margin-left: 0; }
   .cols { columns: 1; }
   .gallery { grid-template-columns: 1fr 1fr; }
   .gallery figure:first-child { grid-column: 1 / -1; }

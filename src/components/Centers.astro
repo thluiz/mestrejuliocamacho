@@ -24,6 +24,7 @@ const centers = centersOf(lang).map((c) => ({ ...c, addresses: [c.address ?? []]
         {c.about.map((p) => <p>{p}</p>)}
         <dl>
           {c.addresses.length > 0 && <><dt>{t.address}</dt><dd>{c.addresses.map((a) => <>{a}<br /></>)}<a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery ?? c.addresses[0])}`} rel="noopener">{t.map}</a></dd></>}
+          {c.family && <><dt>{t.family}</dt><dd>{c.family.name} <span lang="zh-Hant">{c.family.chinese}</span></dd></>}
           {c.director && <><dt>{c.directorLabel}</dt><dd>{c.director}</dd></>}
           {c.email && <><dt>{t.email}</dt><dd><a href={`mailto:${c.email}`}>{c.email}</a></dd></>}
           {c.phone && <><dt>{t.phone}</dt><dd><a href={telLink(c.phone)}>{c.phone}</a></dd></>}
