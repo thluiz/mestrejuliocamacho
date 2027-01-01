@@ -1,0 +1,6 @@
+---
+// Emblem of the Instituto Julio Camacho, shown once per page, in the footer. The name is the same in both languages.
+import { Image } from "astro:assets";
+import emblem from "../assets/instituto-julio-camacho.png";
+---
+<Image class="emblem" src={emblem} alt="Instituto Julio Camacho" width={240} height={240} widths={[240, 336, 480, 532]} sizes="(max-width: 800px) 168px, 240px" quality={90} />

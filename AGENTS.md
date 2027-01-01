@@ -17,6 +17,7 @@ Website of Julio Camacho (Moy Jo Lei Ou), Ving Tsun Senior Master. Live at https
 | Menu, buttons, captions, page descriptions, WhatsApp number, social links | `src/lib/site.ts` |
 | Photos | `src/assets/photos/*.jpg` |
 | Seals of the generations | `src/assets/seals/<generation>.webp` |
+| Emblem of the Institute (footer) | `src/assets/instituto-julio-camacho.png`; never redraw or recolor it |
 | Look | `src/styles/global.css` |
 
 The components in `src/components` decide which photo goes where. Content edits do not need them.
