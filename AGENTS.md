@@ -49,7 +49,8 @@ The `phone` of a center is also its WhatsApp: the button and the contact form se
 ## Writing
 
 - Portuguese of Brazil. Write "Ving Tsun", never "Wing Chun".
-- Names of the centers: "Centro de Transmissão X" in Portuguese, never "Núcleo" or "Centro" alone; "X Branch" in English. Timelines and biographies still say "Núcleo" / "Nucleus": change them only when asked.
+- Names of the centers: "Centro de Transmissão X" in Portuguese, never "Núcleo" or "Centro" alone; "X Branch" in English.
+- Keep "Núcleo" / "Nucleus" in the timelines, biographies and genealogy: it was the term Moy Yat Ving Tsun used at the time.
 - Kung Fu names keep the clan's spelling: Moy Jo Lei Ou, Moy Yat Sang, Moy Lei Wong, Moy Fat Lei.
 - Sober and factual. No slogans, no superlatives that are not in the source, no dashes for effect.
 
@@ -77,7 +78,6 @@ Texts come from the former site, written in 2020. Update these only with an answ
 - Sarasota (formerly Miami): director and the text about the center.
 - Porto: the text about the center.
 - The sentence "O Centro de Transmissão X atende o público geral, ..." of the centers.
-- Whether "Núcleo" / "Nucleus" changes in the historical texts too.
 - The English names of the centers ("Porto Branch, Norte, Portugal") and the subtitle "Immersions in Kung Fu Life".
 - Timelines end in 2020.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
