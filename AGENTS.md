@@ -75,7 +75,6 @@ Texts come from the former site, written in 2020. Update these only with an answ
 - Sarasota (formerly Miami): director, phone and the text about the center.
 - Porto: the text about the center.
 - The English name of Sarasota, "Immersions in Kung Fu Life", is our translation.
-- The two numbers under "Contato direto" (`directPhones`) and their labels: +351 is under "Rio de Janeiro" and (786) under "Miami".
 - Timelines end in 2020.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
 - "Four transmission centers" (`home[0]`).

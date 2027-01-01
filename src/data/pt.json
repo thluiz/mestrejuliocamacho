@@ -322,10 +322,14 @@
   "directPhones": [
     {
       "label": "Rio de Janeiro",
+      "phone": "+55 (21) 99963-6988"
+    },
+    {
+      "label": "Portugal",
       "phone": "+351 937 643 301"
     },
     {
-      "label": "Miami",
+      "label": "Sarasota - Flórida",
       "phone": "+1 (786) 857-1608"
     }
   ]
