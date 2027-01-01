@@ -190,6 +190,7 @@
     {
       "id": "porto",
       "name": "Centro de Transmissão Porto",
+      "subtitle": "Códigos Kung Fu",
       "about": [
         "O Centro de Transmissão Porto atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
@@ -205,7 +206,11 @@
       "place": "Norte, Portugal",
       "button": "visit",
       "photo": "porto",
-      "photoAlt": "Placa da família diante de um painel de musgo e, abaixo, quatro fotos de convivência ao lado da placa completa"
+      "photoAlt": "Placa da família diante de um painel de musgo e, abaixo, quatro fotos de convivência ao lado da placa completa",
+      "link": {
+        "label": "Conheça o espaço",
+        "url": "https://codigoskungfu.com/"
+      }
     },
     {
       "id": "sarasota",

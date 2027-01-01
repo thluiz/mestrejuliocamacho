@@ -76,7 +76,7 @@ Commit messages in English, with no `Co-Authored-By` line.
 Texts come from the former site, written in 2020. Update these only with an answer from a person, then remove the line:
 
 - Sarasota (formerly Miami): director and the text about the center.
-- Porto: the text about the center.
+- Porto: the text about the center, the subtitle "Códigos Kung Fu" and its link labels.
 - The sentence "O Centro de Transmissão X atende o público geral, ..." of the centers.
 - The English names of the centers ("Porto Branch, Norte, Portugal") and the subtitle "Immersions in Kung Fu Life".
 - Timelines end in 2020.
