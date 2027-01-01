@@ -82,5 +82,4 @@ Texts come from the former site, written in 2020. Update these only with an answ
 - Porto: the text about the center, the subtitle "Códigos Kung Fu" and its link labels.
 - The sentence "O Centro de Transmissão X atende o público geral, ..." of the centers.
 - The English names of the centers ("Porto Branch, Norte, Portugal", "Méier Branch, Rio de Janeiro, Brazil") and the subtitle "Immersions in Kung Fu Life".
-- Timelines end in 2020.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
