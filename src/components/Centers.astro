@@ -5,7 +5,7 @@ import { centerWhatsapp, centersOf, fullName, telLink, ui, waLink, type Lang } f
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const buttons = { visit: t.visit, online: t.online, contact: t.getInTouch };
-const hello = { visit: t.helloUnit, online: t.helloUnit, contact: t.helloInfo };
+const hello = { visit: t.helloUnit, online: t.helloOnline, contact: t.helloInfo };
 const centers = centersOf(lang).map((c) => ({ ...c, addresses: [c.address ?? []].flat() }));
 ---
 <Base lang={lang} page="centers" title={t.nav.centers}>
