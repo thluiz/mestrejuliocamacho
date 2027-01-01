@@ -173,13 +173,13 @@
   "centers": [
     {
       "id": "barra",
-      "name": "Núcleo Barra da Tijuca",
+      "name": "Centro Barra da Tijuca",
       "about": [
-        "Situado na Zona Oeste do Rio de Janeiro, o Núcleo Barra da Tijuca é a Sede do Clã Moy Jo Lei Ou e serve como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "Situado na Zona Oeste do Rio de Janeiro, o Centro Barra da Tijuca é a Sede do Clã Moy Jo Lei Ou e atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "address": "Blue Sky, na Av. das Américas, 2300, Bloco B – Sala 318, Barra da Tijuca",
       "director": "Guilherme de Farias",
-      "directorLabel": "Diretor de Núcleo",
+      "directorLabel": "Diretor de Centro",
       "email": "contato@juliocamacho.org",
       "phone": "+55 (21) 99963-6988",
       "place": "Rio de Janeiro, Brasil",
@@ -189,9 +189,9 @@
     },
     {
       "id": "porto",
-      "name": "Núcleo Porto",
+      "name": "Centro Porto",
       "about": [
-        "O Núcleo Porto serve como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "O Centro Porto atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "address": [
         "Cedofeita, Porto",
@@ -199,7 +199,7 @@
       ],
       "mapQuery": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
       "director": "Thiago Silva",
-      "directorLabel": "Diretor de Núcleo",
+      "directorLabel": "Diretor de Centro",
       "email": "portugal@juliocamacho.org",
       "phone": "+351 937 643 301",
       "place": "Porto - Portugal",
@@ -207,12 +207,12 @@
     },
     {
       "id": "sarasota",
-      "name": "Núcleo Sarasota - Imersões na Vida Kung Fu",
+      "name": "Centro Sarasota - Imersões na Vida Kung Fu",
       "about": [
-        "O Núcleo Sarasota serve como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "O Centro Sarasota atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "director": "Mestre Sênior Julio Camacho",
-      "directorLabel": "Diretor de Núcleo",
+      "directorLabel": "Diretor de Centro",
       "phone": "+1 (786) 857-1608",
       "place": "Sarasota - Flórida",
       "button": "previsit",
