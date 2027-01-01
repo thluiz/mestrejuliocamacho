@@ -7,6 +7,7 @@ export type PageKey = "home" | "about" | "vingtsun" | "genealogy" | "family" | "
 export type Center = {
   id: string;
   name: string;
+  shortName: string;
   subtitle?: string;
   place: string;
   about: string[];
@@ -92,6 +93,7 @@ export const ui = {
     phone: "Telefone",
     email: "Email",
     map: "Ver no mapa",
+    centersIndex: "Centros nesta página",
     centersTitle: "Centros de Transmissão da Família Moy Jo Lei Ou",
     vtTitle: "A arte marcial para a luta do dia a dia",
     notFound: "Página não encontrada",
@@ -160,6 +162,7 @@ export const ui = {
     phone: "Phone",
     email: "Email",
     map: "View on map",
+    centersIndex: "Centers on this page",
     centersTitle: "Transmission Centers of the Moy Jo Lei Ou Family",
     vtTitle: "The martial art for the everyday fight",
     notFound: "Page not found",

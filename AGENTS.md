@@ -31,8 +31,9 @@ The first four-digit year in a paragraph becomes its marker, so write "Em 2023, 
 
 **Centers:** the `centers` list. The page, the contact form and the contact emails all read from it, in this order.
 
-- `id`, `name`, `place` and `about` are required. `button` is `visit`, `online` or `contact`.
-- `name` is the short name, used in sentences, the form and the contact page. The title adds `place` to it: "Centro de Transmissão Porto, Norte, Portugal".
+- `id`, `name`, `shortName`, `place` and `about` are required. `button` is `visit`, `online` or `contact`.
+- `shortName` is the text of the link in the index at the top of the page, and `id` is its anchor (`/os-centros/#porto`). Use a short `id` and do not change it later: shared links depend on it.
+- `name` is the name without the location, used in sentences, the form and the contact page. The title adds `place` to it: "Centro de Transmissão Porto, Norte, Portugal".
 - `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone`, `photo`, `subtitle` and `link` (`label` and `url`, shown next to the subtitle) are optional. Leave a field out when there is no data.
 - `address` is a text, or a list when the center has more than one. The map link uses `mapQuery`, or the first address.
 - `photo` is the file name without `.jpg`. `photoAlt` is its alternative text; without it, the page uses `name`.

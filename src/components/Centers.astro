@@ -9,7 +9,12 @@ const hello = { visit: t.helloUnit, online: t.helloOnline, contact: t.helloInfo 
 const centers = centersOf(lang).map((c) => ({ ...c, addresses: [c.address ?? []].flat() }));
 ---
 <Base lang={lang} page="centers" title={t.nav.centers}>
-  <section class="band title"><h1>{t.centersTitle}</h1></section>
+  <section class="band title">
+    <h1>{t.centersTitle}</h1>
+    <nav class="index" aria-label={t.centersIndex}>
+      <ul>{centers.map((c) => <li><a class="link" href={`#${c.id}`}>{c.shortName}</a></li>)}</ul>
+    </nav>
+  </section>
   {centers.map((c, i) => (
     <section class:list={["band split center", { flip: i % 2, solo: !c.photo }]} id={c.id}>
       <div>
