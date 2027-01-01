@@ -12,6 +12,7 @@ export type Center = {
   about: string[];
   button: "visit" | "online" | "contact";
   photo?: string;
+  photoAlt?: string;
   address?: string | string[];
   mapQuery?: string;
   director?: string;

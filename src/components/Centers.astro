@@ -24,7 +24,7 @@ const centers = centersOf(lang).map((c) => ({ ...c, addresses: [c.address ?? []]
         </dl>
         <a class="btn" href={waLink(t.helloUnit(c.name), centerWhatsapp(c))} rel="noopener">{buttons[c.button]}</a>
       </div>
-      {c.photo && <Photo name={c.photo} alt={c.name} />}
+      {c.photo && <Photo name={c.photo} alt={c.photoAlt ?? c.name} />}
     </section>
   ))}
 </Base>

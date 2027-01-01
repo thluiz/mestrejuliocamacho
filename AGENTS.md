@@ -35,7 +35,7 @@ The first four-digit year in a paragraph becomes its marker, so write "Em 2023, 
 - `name` is the short name, used in sentences, the form and the contact page. The title adds `place` to it: "Centro de Transmissão Porto, Norte, Portugal".
 - `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone`, `photo`, `subtitle` and `link` (`label` and `url`, shown next to the subtitle) are optional. Leave a field out when there is no data.
 - `address` is a text, or a list when the center has more than one. The map link uses `mapQuery`, or the first address.
-- `photo` is the file name without `.jpg`.
+- `photo` is the file name without `.jpg`. `photoAlt` is its alternative text; without it, the page uses `name`.
 - A closed center: remove the whole entry from both files.
 
 The `phone` of a center is also its WhatsApp: the button and the contact form send the message to it. `whatsapp` in `src/lib/site.ts` is the general number, used when a center has no phone. The phones under "Contato direto" are in `directPhones`.
