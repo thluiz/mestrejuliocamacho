@@ -180,7 +180,7 @@
       "address": "Blue Sky, na Av. das Américas, 2300, Bloco B – Sala 218, Barra da Tijuca",
       "director": "Guilherme de Farias",
       "directorLabel": "Diretor de Núcleo",
-      "email": "myvt.nucleobarra@gmail.com",
+      "email": "contato@juliocamacho.org",
       "phone": "+55 (21) 99963-6988",
       "place": "Rio de Janeiro, Brasil",
       "button": "visit",
@@ -195,7 +195,7 @@
       ],
       "director": "Thiago Silva",
       "directorLabel": "Diretor de Unidade",
-      "phone": "+55 (21) 99963-6988",
+      "phone": "+351 937 643 301",
       "place": "Online",
       "button": "online",
       "photo": "remote"
@@ -204,13 +204,12 @@
       "id": "sarasota",
       "name": "Núcleo Sarasota - Imersões na Vida Kung Fu",
       "about": [
-        "Com a chegada de Mestre Sênior Julio Camacho à Flórida, em breve será aberto o 1º Centro de Transmissão do Clã Moy Jo Lei Ou nos Estados Unidos em Sarasota, Florida.",
-        "O Núcleo Sarasota servirá como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "O Núcleo Sarasota serve como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "director": "Mestre Sênior Julio Camacho",
       "directorLabel": "Diretor de Núcleo",
       "phone": "+1 (786) 857-1608",
-      "place": "Sarasota, Estados Unidos",
+      "place": "Sarasota - Flórida",
       "button": "previsit"
     }
   ],
@@ -301,7 +300,7 @@
   "directPhones": [
     {
       "label": "Rio de Janeiro",
-      "phone": "+55 (21) 99963-6988"
+      "phone": "+351 937 643 301"
     },
     {
       "label": "Miami",

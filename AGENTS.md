@@ -71,11 +71,9 @@ Commit messages in English, with no `Co-Authored-By` line.
 
 Texts come from the former site, written in 2020. Update these only with an answer from a person, then remove the line:
 
-- Barra da Tijuca: director, phone and email. The address was updated.
-- Sarasota (formerly Miami): address, director, phone and email. It still says it will open soon.
+- Sarasota (formerly Miami): director, phone and the text about the center.
 - The English name of Sarasota, "Immersions in Kung Fu Life", is our translation.
-- Whether the phones shown for Barra da Tijuca, the remote unit and "Contato direto" change to the new WhatsApp number.
-- The (786) number is still labeled "Miami" in `directPhones`.
+- The two numbers under "Contato direto" (`directPhones`) and their labels: +351 is under "Rio de Janeiro" and (786) under "Miami".
 - Timelines end in 2020.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
 - "Four transmission centers" (`home[0]`).

@@ -180,7 +180,7 @@
       "address": "Blue Sky, at Av. das Américas, 2300, Bloco B – Sala 218, Barra da Tijuca",
       "director": "Guilherme de Farias",
       "directorLabel": "Nucleus Director",
-      "email": "myvt.nucleobarra@gmail.com",
+      "email": "contato@juliocamacho.org",
       "phone": "+55 (21) 99963-6988",
       "place": "Rio de Janeiro, Brazil",
       "button": "visit",
@@ -195,7 +195,7 @@
       ],
       "director": "Thiago Silva",
       "directorLabel": "Unit Director",
-      "phone": "+55 (21) 99963-6988",
+      "phone": "+351 937 643 301",
       "place": "Online",
       "button": "online",
       "photo": "remote"
@@ -204,13 +204,12 @@
       "id": "sarasota",
       "name": "Sarasota Branch - Immersions in Kung Fu Life",
       "about": [
-        "With the arrival of Senior Master Julio Camacho in Florida, the first United States Transmission Center of the Clan Moy Jo Lei Ou will open in Sarasota, Florida.",
-        "The Sarasota Branch will serve as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
+        "The Sarasota Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
       "director": "Senior Master Julio Camacho",
       "directorLabel": "Nucleus Director",
       "phone": "+1 (786) 857-1608",
-      "place": "Sarasota, United States",
+      "place": "Sarasota - Florida",
       "button": "previsit"
     }
   ],
@@ -301,7 +300,7 @@
   "directPhones": [
     {
       "label": "Rio de Janeiro",
-      "phone": "+55 (21) 99963-6988"
+      "phone": "+351 937 643 301"
     },
     {
       "label": "Miami",

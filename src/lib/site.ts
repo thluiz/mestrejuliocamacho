@@ -45,7 +45,7 @@ export const paths: Record<Lang, Record<PageKey, string>> = {
 
 export const whatsapp = "351937643301";
 // Centers whose button uses another number, by center id.
-export const centerWhatsapp: Record<string, string> = { sarasota: "5521999636988" };
+export const centerWhatsapp: Record<string, string> = { barra: "5521999636988", sarasota: "5521999636988" };
 export const social = {
   Instagram: "https://www.instagram.com/myvtmi.im/",
   Facebook: "https://www.facebook.com/myvtmi.im",
