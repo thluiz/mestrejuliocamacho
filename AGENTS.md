@@ -48,7 +48,7 @@ The phones under "Contato direto" are in `directPhones`. The contact form and th
 ## Writing
 
 - Portuguese of Brazil. Write "Ving Tsun", never "Wing Chun".
-- Call the centers "Centro" / "Center", never "Núcleo", "Nucleus" or "Branch". Timelines and biographies still say "Núcleo" / "Nucleus": change them only when asked.
+- Names of the centers: "Centro de Transmissão X" in Portuguese, never "Núcleo" or "Centro" alone; "X Branch" in English. Timelines and biographies still say "Núcleo" / "Nucleus": change them only when asked.
 - Kung Fu names keep the clan's spelling: Moy Jo Lei Ou, Moy Yat Sang, Moy Lei Wong, Moy Fat Lei.
 - Sober and factual. No slogans, no superlatives that are not in the source, no dashes for effect.
 
@@ -75,7 +75,8 @@ Texts come from the former site, written in 2020. Update these only with an answ
 
 - Sarasota (formerly Miami): director, phone and the text about the center.
 - Porto: the text about the center.
-- "Center" in the English names, instead of "Branch", and whether the historical texts change too.
+- The sentence "O Centro de Transmissão X atende o público geral, ..." of the centers.
+- Whether "Núcleo" / "Nucleus" changes in the historical texts too.
 - The English name of Sarasota, "Immersions in Kung Fu Life", is our translation.
 - Timelines end in 2020.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.

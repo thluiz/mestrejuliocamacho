@@ -120,6 +120,7 @@ dd { margin: 0; overflow-wrap: anywhere; }
 form { display: grid; gap: 8px; max-width: 520px; margin-top: 28px; }
 label { font-weight: 600; margin-top: 10px; }
 input, select, textarea { width: 100%; min-height: 50px; padding: 12px 14px; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--soft); border-radius: 4px; }
+select { text-overflow: ellipsis; }
 form .btn { justify-self: start; margin-top: 16px; }
 
 .join { position: relative; display: grid; background: #120a08; color: #fff; }
@@ -134,7 +135,7 @@ form .btn { justify-self: start; margin-top: 16px; }
 .foot nav a { display: flex; align-items: center; min-height: 44px; color: inherit; }
 .foot p { margin: 0; width: 100%; font-size: 0.9rem; color: var(--soft); }
 
-@media (max-width: 1000px) { .wide { display: none; } .small { display: block; } }
+@media (max-width: 1000px) { .stack dl { grid-template-columns: 1fr; gap: 0; } .stack dd { margin-bottom: 14px; } .wide { display: none; } .small { display: block; } }
 @media (max-width: 800px) {
   .hero { grid-template-columns: 1fr; }
   .hero figure { order: -1; height: 62svh; max-height: 560px; }
@@ -143,6 +144,7 @@ form .btn { justify-self: start; margin-top: 16px; }
   .hero .role { margin-bottom: 1.2em; }
   .split, .story, .opener .band { grid-template-columns: 1fr; }
   .split.flip > :first-child { order: 0; }
+  .center dl { column-gap: 12px; }
   .split > figure img { max-height: 460px; }
   .cols { columns: 1; }
   .gallery { grid-template-columns: 1fr 1fr; }

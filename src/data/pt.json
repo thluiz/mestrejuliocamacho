@@ -173,9 +173,9 @@
   "centers": [
     {
       "id": "barra",
-      "name": "Centro Barra da Tijuca",
+      "name": "Centro de Transmissão Barra da Tijuca",
       "about": [
-        "Situado na Zona Oeste do Rio de Janeiro, o Centro Barra da Tijuca é a Sede do Clã Moy Jo Lei Ou e atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "Situado na Zona Oeste do Rio de Janeiro, o Centro de Transmissão Barra da Tijuca é a Sede do Clã Moy Jo Lei Ou e atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "address": "Blue Sky, na Av. das Américas, 2300, Bloco B – Sala 318, Barra da Tijuca",
       "director": "Guilherme de Farias",
@@ -189,9 +189,9 @@
     },
     {
       "id": "porto",
-      "name": "Centro Porto",
+      "name": "Centro de Transmissão Porto",
       "about": [
-        "O Centro Porto atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "O Centro de Transmissão Porto atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "address": [
         "Cedofeita, Porto",
@@ -207,9 +207,9 @@
     },
     {
       "id": "sarasota",
-      "name": "Centro Sarasota - Imersões na Vida Kung Fu",
+      "name": "Centro de Transmissão Sarasota - Imersões na Vida Kung Fu",
       "about": [
-        "O Centro Sarasota atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "O Centro de Transmissão Sarasota atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "director": "Mestre Sênior Julio Camacho",
       "directorLabel": "Diretor de Centro",

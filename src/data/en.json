@@ -173,13 +173,13 @@
   "centers": [
     {
       "id": "barra",
-      "name": "Barra da Tijuca Center",
+      "name": "Barra da Tijuca Branch",
       "about": [
-        "Located in the West Zone of Rio de Janeiro, the Barra da Tijuca Center is the headquarters of the Moy Jo Lei Ou Clan and serves the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
+        "Located in the West Zone of Rio de Janeiro, the Barra da Tijuca Branch is the headquarters of the Moy Jo Lei Ou Clan and serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
       "address": "Blue Sky, at Av. das Américas, 2300, Bloco B – Sala 318, Barra da Tijuca",
       "director": "Guilherme de Farias",
-      "directorLabel": "Center Director",
+      "directorLabel": "Nucleus Director",
       "email": "contato@juliocamacho.org",
       "phone": "+55 (21) 99963-6988",
       "place": "Rio de Janeiro, Brazil",
@@ -189,9 +189,9 @@
     },
     {
       "id": "porto",
-      "name": "Porto Center",
+      "name": "Porto Branch",
       "about": [
-        "The Porto Center serves the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
+        "The Porto Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
       "address": [
         "Cedofeita, Porto",
@@ -199,7 +199,7 @@
       ],
       "mapQuery": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
       "director": "Thiago Silva",
-      "directorLabel": "Center Director",
+      "directorLabel": "Nucleus Director",
       "email": "portugal@juliocamacho.org",
       "phone": "+351 937 643 301",
       "place": "Porto - Portugal",
@@ -207,12 +207,12 @@
     },
     {
       "id": "sarasota",
-      "name": "Sarasota Center - Immersions in Kung Fu Life",
+      "name": "Sarasota Branch - Immersions in Kung Fu Life",
       "about": [
-        "The Sarasota Center serves the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
+        "The Sarasota Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
       "director": "Senior Master Julio Camacho",
-      "directorLabel": "Center Director",
+      "directorLabel": "Nucleus Director",
       "phone": "+1 (786) 857-1608",
       "place": "Sarasota - Florida",
       "button": "previsit",
