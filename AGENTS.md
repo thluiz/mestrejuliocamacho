@@ -32,7 +32,8 @@ The first four-digit year in a paragraph becomes its marker, so write "Em 2023, 
 **Centers:** the `centers` list. The page, the contact form and the contact emails all read from it, in this order.
 
 - `id`, `name`, `place` and `about` are required. `button` is `visit`, `online` or `previsit`.
-- `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone` and `photo` are optional. Leave a field out when there is no data.
+- `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone`, `photo` and `link` (`label` and `url`, shown next to the button) are optional. Leave a field out when there is no data.
+- `address` is a text, or a list when the center has more than one. The map link uses `mapQuery`, or the first address.
 - `photo` is the file name without `.jpg`.
 - A closed center: remove the whole entry from both files.
 
@@ -72,7 +73,7 @@ Commit messages in English, with no `Co-Authored-By` line.
 Texts come from the former site, written in 2020. Update these only with an answer from a person, then remove the line:
 
 - Sarasota (formerly Miami): director, phone and the text about the center.
-- Matosinhos and Porto: the names and the text about each center.
+- Porto: the text about the center.
 - The English name of Sarasota, "Immersions in Kung Fu Life", is our translation.
 - The two numbers under "Contato direto" (`directPhones`) and their labels: +351 is under "Rio de Janeiro" and (786) under "Miami".
 - Timelines end in 2020.

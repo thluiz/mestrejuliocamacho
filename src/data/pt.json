@@ -188,17 +188,22 @@
       "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro"
     },
     {
-      "id": "remote",
-      "name": "Unidade Especial de Acesso Remoto",
+      "id": "porto",
+      "name": "Núcleo Porto",
       "about": [
-        "A Unidade Especial de Acesso Remoto serve como centro de transmissão online para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou, que não estão fisicamente presentes no mesmo ambiente."
+        "O Núcleo Porto serve como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
+      "address": [
+        "Cedofeita, Porto",
+        "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal"
+      ],
+      "mapQuery": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
       "director": "Thiago Silva",
-      "directorLabel": "Diretor de Unidade",
+      "directorLabel": "Diretor de Núcleo",
+      "email": "portugal@juliocamacho.org",
       "phone": "+351 937 643 301",
-      "place": "Online",
-      "button": "online",
-      "photo": "remote"
+      "place": "Porto - Portugal",
+      "button": "visit"
     },
     {
       "id": "sarasota",
@@ -210,34 +215,24 @@
       "directorLabel": "Diretor de Núcleo",
       "phone": "+1 (786) 857-1608",
       "place": "Sarasota - Flórida",
-      "button": "previsit"
+      "button": "previsit",
+      "link": {
+        "label": "Conheça as imersões",
+        "url": "https://viagens.juliocamacho.org/search/label/Imers%C3%A3o"
+      }
     },
     {
-      "id": "matosinhos",
-      "name": "Núcleo Matosinhos",
+      "id": "remote",
+      "name": "Unidade Especial de Acesso Remoto",
       "about": [
-        "O Núcleo Matosinhos serve como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
-      ],
-      "address": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
-      "director": "Thiago Silva",
-      "directorLabel": "Diretor de Núcleo",
-      "email": "portugal@juliocamacho.org",
-      "phone": "+351 937 643 301",
-      "place": "Matosinhos, Portugal",
-      "button": "visit"
-    },
-    {
-      "id": "porto",
-      "name": "Núcleo Porto",
-      "about": [
-        "O Núcleo Porto serve como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "A Unidade Especial de Acesso Remoto serve como centro de transmissão online para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou, que não estão fisicamente presentes no mesmo ambiente."
       ],
       "director": "Thiago Silva",
-      "directorLabel": "Diretor de Núcleo",
-      "email": "portugal@juliocamacho.org",
+      "directorLabel": "Diretor de Unidade",
       "phone": "+351 937 643 301",
-      "place": "Porto - Portugal",
-      "button": "visit"
+      "place": "Online",
+      "button": "online",
+      "photo": "remote"
     }
   ],
   "about": [

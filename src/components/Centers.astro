@@ -4,7 +4,7 @@ import Photo from "./Photo.astro";
 import { centerWhatsapp, centersOf, telLink, ui, waLink, type Lang } from "../lib/site";
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
-const centers = centersOf(lang);
+const centers = centersOf(lang).map((c) => ({ ...c, addresses: [c.address ?? []].flat() }));
 ---
 <Base lang={lang} page="centers" title={t.nav.centers}>
   <section class="band title"><h1>{t.centersTitle}</h1></section>
@@ -15,12 +15,15 @@ const centers = centersOf(lang);
         <h2>{c.name}</h2>
         {c.about.map((p) => <p>{p}</p>)}
         <dl>
-          {c.address && <><dt>{t.address}</dt><dd>{c.address}<br /><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery ?? c.address)}`} rel="noopener">{t.map}</a></dd></>}
+          {c.addresses.length > 0 && <><dt>{t.address}</dt><dd>{c.addresses.map((a) => <>{a}<br /></>)}<a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery ?? c.addresses[0])}`} rel="noopener">{t.map}</a></dd></>}
           {c.director && <><dt>{c.directorLabel}</dt><dd>{c.director}</dd></>}
           {c.email && <><dt>{t.email}</dt><dd><a href={`mailto:${c.email}`}>{c.email}</a></dd></>}
           {c.phone && <><dt>{t.phone}</dt><dd><a href={telLink(c.phone)}>{c.phone}</a></dd></>}
         </dl>
-        <a class="btn" href={waLink(t.helloUnit(c.name), centerWhatsapp[c.id])} rel="noopener">{t[c.button]}</a>
+        <div class="acts">
+          <a class="btn" href={waLink(t.helloUnit(c.name), centerWhatsapp[c.id])} rel="noopener">{t[c.button]}</a>
+          {c.link && <a class="link" href={c.link.url} rel="noopener">{c.link.label}</a>}
+        </div>
       </div>
       {c.photo && <Photo name={c.photo} alt={c.name} />}
     </section>

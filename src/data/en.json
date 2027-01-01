@@ -188,17 +188,22 @@
       "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro"
     },
     {
-      "id": "remote",
-      "name": "Special Access Remote Unit",
+      "id": "porto",
+      "name": "Porto Branch",
       "about": [
-        "The Special Remote Access Unit serves as an online transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan, who are not physically present in the same environment."
+        "The Porto Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
+      "address": [
+        "Cedofeita, Porto",
+        "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal"
+      ],
+      "mapQuery": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
       "director": "Thiago Silva",
-      "directorLabel": "Unit Director",
+      "directorLabel": "Nucleus Director",
+      "email": "portugal@juliocamacho.org",
       "phone": "+351 937 643 301",
-      "place": "Online",
-      "button": "online",
-      "photo": "remote"
+      "place": "Porto - Portugal",
+      "button": "visit"
     },
     {
       "id": "sarasota",
@@ -210,34 +215,24 @@
       "directorLabel": "Nucleus Director",
       "phone": "+1 (786) 857-1608",
       "place": "Sarasota - Florida",
-      "button": "previsit"
+      "button": "previsit",
+      "link": {
+        "label": "See the immersions",
+        "url": "https://viagens.juliocamacho.org/search/label/Imers%C3%A3o"
+      }
     },
     {
-      "id": "matosinhos",
-      "name": "Matosinhos Branch",
+      "id": "remote",
+      "name": "Special Access Remote Unit",
       "about": [
-        "The Matosinhos Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
-      ],
-      "address": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
-      "director": "Thiago Silva",
-      "directorLabel": "Nucleus Director",
-      "email": "portugal@juliocamacho.org",
-      "phone": "+351 937 643 301",
-      "place": "Matosinhos, Portugal",
-      "button": "visit"
-    },
-    {
-      "id": "porto",
-      "name": "Porto Branch",
-      "about": [
-        "The Porto Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
+        "The Special Remote Access Unit serves as an online transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan, who are not physically present in the same environment."
       ],
       "director": "Thiago Silva",
-      "directorLabel": "Nucleus Director",
-      "email": "portugal@juliocamacho.org",
+      "directorLabel": "Unit Director",
       "phone": "+351 937 643 301",
-      "place": "Porto - Portugal",
-      "button": "visit"
+      "place": "Online",
+      "button": "online",
+      "photo": "remote"
     }
   ],
   "about": [
