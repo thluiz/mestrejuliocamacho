@@ -73,16 +73,16 @@
         "body": [
           "The figure of a warrior-like leadership of the opera company King Fa Wui Gwun (“Jade Flower Society”), Wong Wa Bo performed itinerant shows in southern China, on vessels that became known as Red Reed.",
           "The cultural influence of these shows ended up bringing together leaders of a revolutionary political movement, which fought to restore the Chinese Ming dynasty, then overthrown by the Manchurians (Ching).",
-          "It was in this context that Wong Wa Bo met Leung Laan Gwai and passed on all the knowledge of Ving Tsun to him."
+          "It was in this context that Wong Wa Bo met Leung Lan Gwai and passed on all the knowledge of Ving Tsun to him."
         ]
       },
       {
         "n": 4,
         "label": "4th Generation",
-        "name": "Leung Laan Gwai",
+        "name": "Leung Lan Gwai",
         "kungFuName": null,
         "body": [
-          "Coming from a traditional and wealthy Fat Shan family, Leung Laan Gwai was a leader of the revolutionary movement against the Ching Manchu Dynasty.",
+          "Coming from a traditional and wealthy Fat Shan family, Leung Lan Gwai was a leader of the revolutionary movement against the Ching Manchu Dynasty.",
           "He became a disciple of Wong Wa Bo and later a revered martial artist.",
           "In old age, he gave up everything and started to dedicate himself to monastic life, becoming known by the name Toey Am. Before doing so, he transmitted the Ving Tsun to the rower of the Red Reed, Leung Yi Tai."
         ]
@@ -177,46 +177,54 @@
       "about": [
         "Located in the West Zone of Rio de Janeiro, the Barra da Tijuca Branch is the headquarters of the Moy Jo Lei Ou Clan and serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
-      "address": "Shopping Downtown, at Av. Das Américas, 500, Bloco 21 – Sala 218, Barra da Tijuca",
+      "address": "Blue Sky, at Av. das Américas, 2300, Bloco B – Sala 318, Barra da Tijuca",
       "director": "Guilherme de Farias",
-      "directorLabel": "Nucleus Director",
-      "email": "myvt.nucleobarra@gmail.com",
+      "directorLabel": "Branch Director",
+      "email": "contato@juliocamacho.org",
       "phone": "+55 (21) 99963-6988",
       "place": "Rio de Janeiro, Brazil",
       "button": "visit",
       "photo": "barra",
-      "mapQuery": "Shopping Downtown, at Av. Das Américas, 500, Bloco 21 – Sala 218, Barra da Tijuca, Rio de Janeiro"
+      "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro"
     },
     {
-      "id": "ipanema",
-      "name": "Ipanema Branch",
+      "id": "porto",
+      "name": "Porto Branch",
       "about": [
-        "Located in the South Zone of Rio de Janeiro, the Ipanema Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
+        "The Porto Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
-      "address": "R. Visconde de Pirajá, 580 – Loja 225, Ipanema",
-      "director": "Cláudio Teixeira",
-      "directorLabel": "Nucleus Director",
-      "email": "myvt.nucleoipanema@gmail.com",
-      "phone": "+55 (21) 99963-6988",
-      "place": "Rio de Janeiro, Brazil",
+      "address": [
+        "Cedofeita, Porto",
+        "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal"
+      ],
+      "mapQuery": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
+      "director": "Thiago Silva",
+      "directorLabel": "Branch Director",
+      "email": "portugal@juliocamacho.org",
+      "phone": "+351 937 643 301",
+      "place": "Norte, Portugal",
       "button": "visit",
-      "photo": "ipanema",
-      "mapQuery": "R. Visconde de Pirajá, 580 – Loja 225, Ipanema, Rio de Janeiro"
+      "photo": "porto",
+      "photoAlt": "Wooden plaque with Chinese characters and the plum blossom emblem, in front of a moss panel"
     },
     {
-      "id": "tijuca",
-      "name": "Tijuca Studio",
+      "id": "sarasota",
+      "name": "Sarasota Branch",
+      "subtitle": "Immersions in Kung Fu Life",
       "about": [
-        "Located in the North Zone of Rio de Janeiro, the Tijuca Studio serves as a transmission center for the general public and regular members of the Moy Jo Lei Ou Clan."
+        "The Sarasota Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
-      "address": "R. Haddock Lobo, 369 – Sala 501, Tijuca",
-      "director": "Roberto Viana & Rodrigo Moreira",
-      "directorLabel": "Studio Directors",
-      "phone": "+55 (21) 99963-6988",
-      "place": "Rio de Janeiro, Brazil",
-      "button": "visit",
-      "photo": "tijuca",
-      "mapQuery": "R. Haddock Lobo, 369 – Sala 501, Tijuca, Rio de Janeiro"
+      "director": "Senior Master Julio Camacho",
+      "directorLabel": "Branch Director",
+      "phone": "+1 (786) 857-1608",
+      "place": "Florida, USA",
+      "button": "contact",
+      "link": {
+        "label": "See the immersions",
+        "url": "https://viagens.juliocamacho.org/search/label/Imers%C3%A3o"
+      },
+      "photo": "sarasota",
+      "photoAlt": "Group portrait in formal attire, with wooden plaques with Chinese characters and the plum blossom emblem"
     },
     {
       "id": "remote",
@@ -226,23 +234,11 @@
       ],
       "director": "Thiago Silva",
       "directorLabel": "Unit Director",
-      "phone": "+55 (21) 99963-6988",
+      "phone": "+351 937 643 301",
       "place": "Online",
       "button": "online",
-      "photo": "remote"
-    },
-    {
-      "id": "miami",
-      "name": "Miami Branch",
-      "about": [
-        "With the arrival of Senior Master Julio Camacho in Florida, the first United States Transmission Center of the Clan Moy Jo Lei Ou will open in Miami, Florida.",
-        "The Miami Branch will serve as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
-      ],
-      "director": "Senior Master Julio Camacho",
-      "directorLabel": "Nucleus Director",
-      "phone": "+1 (786) 857-1608",
-      "place": "Miami, United States",
-      "button": "previsit"
+      "photo": "remote",
+      "photoAlt": "Online meeting of the Moy Jo Lei Ou Family"
     }
   ],
   "about": [
@@ -264,7 +260,7 @@
         "In the period from 2006 to 2012, he represented Brazil several times, accompanying the Matriarch of the Moy Yat Lineage and the entourage of Senior Masters back to the birth cities of the Ving Tsun System in China.",
         "Visiting Hong Kong, he demonstrated some of the traditional contents of the Ving Tsun System at the historic headquarters of the Hong Kong Ving Tsun Athletic Association, as well as in Paris, France.",
         "He visited historic sites of the Ving Tsun System, such as the King Fa Wui Gun in Foshan, home of the Cantonese Opera and where three generations of the Lineage were based, and the Ching Woo Athletic Association, one of the first international martial arts institutes in China.",
-        "He got to know the hometown of his Kung Fu Ancestors, such as the Gu Lo Village, birthplace of Patriarch Leung Jaan, and the district of Shunde, homeland of Patriarch Chan Wah Shun, master of Ip Man."
+        "He got to know the hometown of his Kung Fu Ancestors, such as the Gu Lo Village, birthplace of Patriarch Leung Jaan, and the district of Shunde, homeland of Patriarch Chan Wah Sun, master of Ip Man."
       ]
     },
     {
@@ -290,7 +286,7 @@
         "On May 26, 2006, the Moy Jo Lei Ou Family receives its first disciple: Leonardo Santos dos Reis, who received the Kung Fu Name “Moy Lei Wong”.",
         "In 2008, Master Julio Camacho began the process of expanding the Ving Tsun System in the City of Rio de Janeiro, opening units in the South, West, and North Zones of the city. With this, the Moy Jo Lei Ou Family becomes the first Kung Fu Family in Rio de Janeiro to expand their centers to more than one location.",
         "In 2014, Master Julio Camacho was promoted to Senior Master by the Moy Yat Ving Tsun Martial Intelligence and by the International Moy Yat Ving Tsun Federation, two of the most respected organizations in the world in the transmission and preservation of the Ving Tsun System.",
-        "In 2015, the Moy Jo Lei Ou Family once again becomes a pioneer within the Great Clan Moy Yat Sang when two disciples, Leonardo dos Santos Reis “Moy Lei Wong” and Thiago Pereira da Silva “Moy Fat Lei”, are titled as the first Qualified Masters of 12th generation in Latin America.",
+        "In 2015, the Moy Jo Lei Ou Family once again becomes a pioneer within the Great Clan Moy Yat Sang when two disciples, Leonardo Santos dos Reis “Moy Lei Wong” and Thiago Pereira da Silva “Moy Fat Lei”, are titled as the first Qualified Masters of 12th generation in Latin America.",
         "The following year, in 2016, with the beginning of the Kung Fu Family of his disciple Moy Fat Lei, the Moy Jo Lei Ou Family is elevated to Clan status.",
         "In 2017, the Fundamental Program of the Moy Jo Lei Ou Clan is developed and presented in a way that better introduces and preserves Ving Tsun’s Legacy in the West.",
         "In 2019, the Moy Jo Lei Ou Clan celebrates, with 50 disciples, the 50 years of its leader Senior Master Julio Camacho. In this celebration, the traditional golden decade of a Ving Tsun master begins, a symbolic time in which the combination of vigor and wisdom is at its greatest potential.",
@@ -335,7 +331,11 @@
       "phone": "+55 (21) 99963-6988"
     },
     {
-      "label": "Miami",
+      "label": "Portugal",
+      "phone": "+351 937 643 301"
+    },
+    {
+      "label": "Sarasota - Florida",
       "phone": "+1 (786) 857-1608"
     }
   ]

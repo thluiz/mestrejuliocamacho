@@ -31,22 +31,26 @@ The first four-digit year in a paragraph becomes its marker, so write "Em 2023, 
 
 **Centers:** the `centers` list. The page, the contact form and the contact emails all read from it, in this order.
 
-- `id`, `name`, `place` and `about` are required. `button` is `visit`, `online` or `previsit`.
-- `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone` and `photo` are optional. Leave a field out when there is no data.
-- `photo` is the file name without `.jpg`.
+- `id`, `name`, `place` and `about` are required. `button` is `visit`, `online` or `contact`.
+- `name` is the short name, used in sentences, the form and the contact page. The title adds `place` to it: "Centro de Transmissão Porto, Norte, Portugal".
+- `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone`, `photo`, `subtitle` and `link` (`label` and `url`, shown next to the subtitle) are optional. Leave a field out when there is no data.
+- `address` is a text, or a list when the center has more than one. The map link uses `mapQuery`, or the first address.
+- `photo` is the file name without `.jpg`. `photoAlt` is its alternative text; without it, the page uses `name`.
 - A closed center: remove the whole entry from both files.
 
-The phones under "Contato direto" are in `directPhones`. The WhatsApp buttons use one number for every center: `whatsapp` in `src/lib/site.ts`.
+The `phone` of a center is also its WhatsApp: the button and the contact form send the message to it. `whatsapp` in `src/lib/site.ts` is the general number, used when a center has no phone. The phones under "Contato direto" are in `directPhones`.
 
 **Genealogy:** `genealogy.generations`. Portraits are mapped in `generationPhotos`, in `src/lib/site.ts`.
 
-**A new photo:** JPEG, at least 1200 px on the longest side, without EXIF metadata, because this repository is public. Use photos of people only when the person asking confirms they may be published, and take extra care with children.
+**A new photo:** JPEG, at least 1200 px on the longest side, without EXIF metadata, because this repository is public. Use photos of people only when the person asking confirms they may be published, and take extra care with children. Photos sent by the site owner come from the family's own collection and may be published.
 
 **A missing seal:** `python tools/extract_seal.py <photo> <generation>`.
 
 ## Writing
 
 - Portuguese of Brazil. Write "Ving Tsun", never "Wing Chun".
+- Names of the centers: "Centro de Transmissão X" in Portuguese, never "Núcleo" or "Centro" alone; "X Branch" in English.
+- Keep "Núcleo" / "Nucleus" in the timelines, biographies and genealogy: it was the term Moy Yat Ving Tsun used at the time.
 - Kung Fu names keep the clan's spelling: Moy Jo Lei Ou, Moy Yat Sang, Moy Lei Wong, Moy Fat Lei.
 - Sober and factual. No slogans, no superlatives that are not in the source, no dashes for effect.
 
@@ -71,10 +75,9 @@ Commit messages in English, with no `Co-Authored-By` line.
 
 Texts come from the former site, written in 2020. Update these only with an answer from a person, then remove the line:
 
-- Addresses, directors, phones and emails of every center. Miami still says it will open soon.
+- Sarasota (formerly Miami): director and the text about the center.
+- Porto: the text about the center.
+- The sentence "O Centro de Transmissão X atende o público geral, ..." of the centers.
+- The English names of the centers ("Porto Branch, Norte, Portugal") and the subtitle "Immersions in Kung Fu Life".
 - Timelines end in 2020.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
-- "Four transmission centers" (`home[0]`).
-- Seal of the 7th generation: the former site repeated the 2nd generation seal.
-- Spellings that vary in the source: Chan Wah Sun / Shun, Leung Laan / Lan Gwai, Leonardo Santos dos Reis / dos Santos Reis.
-- Whether the (786) number in Miami uses WhatsApp.

@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Photo from "./Photo.astro";
-import { centersOf, content, telLink, ui, whatsapp, type Lang } from "../lib/site";
+import { centerWhatsapp, centersOf, content, telLink, ui, whatsapp, type Lang } from "../lib/site";
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const centers = centersOf(lang);
@@ -13,7 +13,7 @@ const centers = centersOf(lang);
       <p class="lead">{t.contactIntro}</p>
       <form id="contact" action={`https://wa.me/${whatsapp}`} method="get" data-number={whatsapp} data-hello={t.hello("{name}", "{unit}")}>
         <label for="c-name">{t.fName}</label><input id="c-name" autocomplete="name" required />
-        <label for="c-unit">{t.fUnit}</label><select id="c-unit">{centers.map((c) => <option>{c.name}</option>)}</select>
+        <label for="c-unit">{t.fUnit}</label><select id="c-unit">{centers.map((c) => <option data-number={centerWhatsapp(c)}>{c.name}</option>)}</select>
         <label for="c-msg">{t.fMsg}</label><textarea id="c-msg" rows="4"></textarea>
         <button class="btn">{t.fSend}</button>
       </form>
@@ -35,6 +35,7 @@ const centers = centersOf(lang);
     e.preventDefault();
     const hello = form.dataset.hello!.replace("{name}", () => val("c-name")).replace("{unit}", () => val("c-unit"));
     const text = [hello, val("c-msg")].filter(Boolean).join("\n\n");
-    window.location.href = `https://wa.me/${form.dataset.number}?text=${encodeURIComponent(text)}`;
+    const unit = document.querySelector<HTMLSelectElement>("#c-unit")!.selectedOptions[0];
+    window.location.href = `https://wa.me/${unit?.dataset.number || form.dataset.number}?text=${encodeURIComponent(text)}`;
   });
 </script>

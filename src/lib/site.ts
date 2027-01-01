@@ -7,19 +7,25 @@ export type PageKey = "home" | "about" | "vingtsun" | "genealogy" | "family" | "
 export type Center = {
   id: string;
   name: string;
+  subtitle?: string;
   place: string;
   about: string[];
-  button: "visit" | "online" | "previsit";
+  button: "visit" | "online" | "contact";
   photo?: string;
-  address?: string;
+  photoAlt?: string;
+  address?: string | string[];
   mapQuery?: string;
   director?: string;
   directorLabel?: string;
   email?: string;
   phone?: string;
+  link?: { label: string; url: string };
 };
 
 export const content = { pt, en };
+// Title of a center: short name plus location. The online unit has no location to add.
+// Non-breaking spaces keep "Rio de Janeiro" on one line.
+export const fullName = (c: Center) => (c.button === "online" ? c.name : `${c.name}, ${c.place.replace(/(?<!,) /g, "\u00a0")}`);
 export const centersOf = (lang: Lang) => content[lang].centers as Center[];
 
 export const paths: Record<Lang, Record<PageKey, string>> = {
@@ -43,7 +49,10 @@ export const paths: Record<Lang, Record<PageKey, string>> = {
   },
 };
 
-export const whatsapp = "5521999636988";
+// General number, for when there is no center or the center has no phone.
+export const whatsapp = "351937643301";
+// The phone of a center is also its WhatsApp, in the button and in the form.
+export const centerWhatsapp = (c: Center) => c.phone?.replace(/\D/g, "") || whatsapp;
 export const social = {
   Instagram: "https://www.instagram.com/myvtmi.im/",
   Facebook: "https://www.facebook.com/myvtmi.im",
@@ -60,8 +69,8 @@ export const ui = {
     kungFuName: "Moy Jo Lei Ou",
     kungFuMeaning: "“Aquele que honra os ancestrais.” Uma das interpretações do Nome Kung Fu de Julio Camacho.",
     visit: "Agende uma visita",
-    online: "Agende uma aula online",
-    previsit: "Pré-agende uma visita",
+    online: "Agende uma consulta online",
+    getInTouch: "Entre em contato",
     readBio: "Conheça a trajetória",
     lineage: "A genealogia da Linhagem Moy Yat",
     lineageAll: "Ver as onze gerações",
@@ -76,6 +85,8 @@ export const ui = {
     fSend: "Abrir no WhatsApp",
     hello: (n: string, u: string) => `Olá! Meu nome é ${n}. Tenho interesse em: ${u}.`,
     helloUnit: (u: string) => `Olá! Gostaria de agendar uma visita. Unidade: ${u}.`,
+    helloOnline: (u: string) => `Olá! Gostaria de agendar uma consulta online. Unidade: ${u}.`,
+    helloInfo: (u: string) => `Olá! Gostaria de mais informações. Unidade: ${u}.`,
     direct: "Contato direto",
     address: "Endereço",
     phone: "Telefone",
@@ -93,7 +104,7 @@ export const ui = {
       vingtsun: "O Sistema Ving Tsun e os programas Fundamental, Experiencial e Tradicional do Clã Moy Jo Lei Ou.",
       genealogy: "As onze gerações da Linhagem Moy Yat, de Yim Ving Tsun a Julio Camacho.",
       family: "A história da Família Moy Jo Lei Ou, fundada em 15 de março de 2003.",
-      centers: "Centros de transmissão do Ving Tsun no Rio de Janeiro, online e em Miami.",
+      centers: "Centros de transmissão do Ving Tsun no Rio de Janeiro, no Porto, em Sarasota e online.",
       contact: "Fale com a Família Moy Jo Lei Ou e agende uma visita.",
     },
     captions: {
@@ -126,8 +137,8 @@ export const ui = {
     kungFuName: "Moy Jo Lei Ou",
     kungFuMeaning: "“The one that honors the ancestors.” One of the interpretations of Julio Camacho’s Kung Fu Name.",
     visit: "Schedule a visit",
-    online: "Schedule an online class",
-    previsit: "Pre-schedule a visit",
+    online: "Schedule an online consultation",
+    getInTouch: "Get in touch",
     readBio: "Read his story",
     lineage: "The genealogy of the Moy Yat Lineage",
     lineageAll: "See all eleven generations",
@@ -142,6 +153,8 @@ export const ui = {
     fSend: "Open in WhatsApp",
     hello: (n: string, u: string) => `Hello! My name is ${n}. I am interested in: ${u}.`,
     helloUnit: (u: string) => `Hello! I would like to schedule a visit. Unit: ${u}.`,
+    helloOnline: (u: string) => `Hello! I would like to schedule an online consultation. Unit: ${u}.`,
+    helloInfo: (u: string) => `Hello! I would like more information. Unit: ${u}.`,
     direct: "Direct contact",
     address: "Address",
     phone: "Phone",
@@ -159,7 +172,7 @@ export const ui = {
       vingtsun: "The Ving Tsun System and the Fundamental, Experiential and Traditional programs of the Moy Jo Lei Ou Clan.",
       genealogy: "The eleven generations of the Moy Yat Lineage, from Yim Ving Tsun to Julio Camacho.",
       family: "The history of the Moy Jo Lei Ou Family, founded on March 15, 2003.",
-      centers: "Ving Tsun transmission centers in Rio de Janeiro, online and in Miami.",
+      centers: "Ving Tsun transmission centers in Rio de Janeiro, Porto, Sarasota and online.",
       contact: "Talk to the Moy Jo Lei Ou Family and schedule a visit.",
     },
     captions: {
@@ -194,5 +207,5 @@ export function photo(name: string): ImageMetadata {
 }
 export const seal = (n: number) => sealFiles[`../assets/seals/${n}.webp`]?.default;
 export const generationPhotos: Record<number, string> = { 8: "ip-man", 9: "moy-yat", 10: "leo-imamura", 11: "portrait-formal" };
-export const waLink = (text: string) => `https://wa.me/${whatsapp}?text=${encodeURIComponent(text)}`;
+export const waLink = (text: string, number: string) => `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
 export const telLink = (phone: string) => `tel:${phone.replace(/[^+\d]/g, "")}`;
