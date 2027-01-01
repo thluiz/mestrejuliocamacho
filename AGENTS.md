@@ -72,6 +72,7 @@ Commit messages in English, with no `Co-Authored-By` line.
 Texts come from the former site, written in 2020. Update these only with an answer from a person, then remove the line:
 
 - Sarasota (formerly Miami): director, phone and the text about the center.
+- Matosinhos and Porto: the names and the text about each center.
 - The English name of Sarasota, "Immersions in Kung Fu Life", is our translation.
 - The two numbers under "Contato direto" (`directPhones`) and their labels: +351 is under "Rio de Janeiro" and (786) under "Miami".
 - Timelines end in 2020.
