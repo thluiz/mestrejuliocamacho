@@ -203,7 +203,9 @@
       "email": "portugal@juliocamacho.org",
       "phone": "+351 937 643 301",
       "place": "Norte, Portugal",
-      "button": "visit"
+      "button": "visit",
+      "photo": "porto",
+      "photoAlt": "Placa de madeira com caracteres chineses e o emblema da flor de ameixeira, diante de um painel de musgo"
     },
     {
       "id": "sarasota",

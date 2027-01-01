@@ -147,6 +147,7 @@ form .btn { justify-self: start; margin-top: 16px; }
   .split.flip > :first-child { order: 0; }
   .center dl { column-gap: 12px; }
   .split > figure img { max-height: 460px; }
+  #porto > figure img { max-height: none; } /* the whole plaque */
   .cols { columns: 1; }
   .gallery { grid-template-columns: 1fr 1fr; }
   .gallery figure:first-child { grid-column: 1 / -1; }

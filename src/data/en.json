@@ -203,7 +203,9 @@
       "email": "portugal@juliocamacho.org",
       "phone": "+351 937 643 301",
       "place": "Norte, Portugal",
-      "button": "visit"
+      "button": "visit",
+      "photo": "porto",
+      "photoAlt": "Wooden plaque with Chinese characters and the plum blossom emblem, in front of a moss panel"
     },
     {
       "id": "sarasota",
