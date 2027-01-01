@@ -117,6 +117,9 @@ figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--soft); }
 dt { color: var(--soft); }
 dd { margin: 0; overflow-wrap: anywhere; }
 .center .sub { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; margin-top: -0.4em; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.photos img { width: 100%; }
+.photos > :first-child { grid-column: 1 / -1; }
 .center.solo { grid-template-columns: 1fr; }
 
 form { display: grid; gap: 8px; max-width: 520px; margin-top: 28px; }
@@ -148,7 +151,6 @@ form .btn { justify-self: start; margin-top: 16px; }
   .split.flip > :first-child { order: 0; }
   .center dl { column-gap: 12px; }
   .split > figure img { max-height: 460px; }
-  #porto > figure img { max-height: none; } /* the whole plaque */
   #sarasota > figure img { margin-left: 0; }
   .cols { columns: 1; }
   .gallery { grid-template-columns: 1fr 1fr; }

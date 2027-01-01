@@ -205,7 +205,25 @@
       "place": "Norte, Portugal",
       "button": "visit",
       "photo": "porto",
-      "photoAlt": "Placa de madeira com caracteres chineses e o emblema da flor de ameixeira, diante de um painel de musgo"
+      "photoAlt": "Placa de madeira com caracteres chineses e o emblema da flor de ameixeira, diante de um painel de musgo",
+      "morePhotos": [
+        {
+          "photo": "porto-1",
+          "alt": "Duas pessoas diante do painel de musgo"
+        },
+        {
+          "photo": "porto-2",
+          "alt": "Três pessoas à mesa de um café"
+        },
+        {
+          "photo": "porto-3",
+          "alt": "Duas pessoas em uma sala"
+        },
+        {
+          "photo": "porto-4",
+          "alt": "Quatro pessoas à mesa"
+        }
+      ]
     },
     {
       "id": "sarasota",

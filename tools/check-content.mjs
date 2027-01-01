@@ -42,11 +42,17 @@ for (const [lang, d] of [["pt", pt], ["en", en]]) {
     for (const key of ["id", "name", "place", "about"]) if (!c[key]?.length) fail(`centers ${c.id} (${lang}): missing ${key}`);
     if (!["visit", "online", "contact"].includes(c.button)) fail(`centers ${c.id} (${lang}): invalid button "${c.button}"`);
     if (c.photo && !existsSync(`src/assets/photos/${c.photo}.jpg`)) fail(`centers ${c.id} (${lang}): photo ${c.photo}.jpg not found`);
+    for (const p of c.morePhotos ?? []) {
+      if (!p.alt) fail(`centers ${c.id} (${lang}): photo ${p.photo} has no alt`);
+      if (!existsSync(`src/assets/photos/${p.photo}.jpg`)) fail(`centers ${c.id} (${lang}): photo ${p.photo}.jpg not found`);
+    }
   }
 }
 for (const c of pt.centers) {
   const other = en.centers.find((x) => x.id === c.id);
   for (const key of ["phone", "email", "photo"]) if (other && c[key] !== other[key]) fail(`centers ${c.id}: ${key} differs between pt and en`);
+  const more = (center) => String((center?.morePhotos ?? []).map((p) => p.photo));
+  if (other && more(c) !== more(other)) fail(`centers ${c.id}: morePhotos differ between pt and en`);
 }
 
 if (errors.length) {
