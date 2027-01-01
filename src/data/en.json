@@ -205,25 +205,7 @@
       "place": "Norte, Portugal",
       "button": "visit",
       "photo": "porto",
-      "photoAlt": "Wooden plaque with Chinese characters and the plum blossom emblem, in front of a moss panel",
-      "morePhotos": [
-        {
-          "photo": "porto-1",
-          "alt": "Two people in front of the moss panel"
-        },
-        {
-          "photo": "porto-2",
-          "alt": "Three people at a café table"
-        },
-        {
-          "photo": "porto-3",
-          "alt": "Two people in a room"
-        },
-        {
-          "photo": "porto-4",
-          "alt": "Four people at a table"
-        }
-      ]
+      "photoAlt": "Family plaque in front of a moss panel and, below, four photos of people together beside the full plaque"
     },
     {
       "id": "sarasota",
