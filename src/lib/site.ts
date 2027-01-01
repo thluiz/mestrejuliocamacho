@@ -45,7 +45,7 @@ export const paths: Record<Lang, Record<PageKey, string>> = {
 
 export const whatsapp = "351937643301";
 // Centers whose button uses another number, by center id.
-export const centerWhatsapp: Record<string, string> = { miami: "5521999636988" };
+export const centerWhatsapp: Record<string, string> = { sarasota: "5521999636988" };
 export const social = {
   Instagram: "https://www.instagram.com/myvtmi.im/",
   Facebook: "https://www.facebook.com/myvtmi.im",
@@ -95,7 +95,7 @@ export const ui = {
       vingtsun: "O Sistema Ving Tsun e os programas Fundamental, Experiencial e Tradicional do Clã Moy Jo Lei Ou.",
       genealogy: "As onze gerações da Linhagem Moy Yat, de Yim Ving Tsun a Julio Camacho.",
       family: "A história da Família Moy Jo Lei Ou, fundada em 15 de março de 2003.",
-      centers: "Centros de transmissão do Ving Tsun no Rio de Janeiro, online e em Miami.",
+      centers: "Centros de transmissão do Ving Tsun no Rio de Janeiro, online e em Sarasota.",
       contact: "Fale com a Família Moy Jo Lei Ou e agende uma visita.",
     },
     captions: {
@@ -161,7 +161,7 @@ export const ui = {
       vingtsun: "The Ving Tsun System and the Fundamental, Experiential and Traditional programs of the Moy Jo Lei Ou Clan.",
       genealogy: "The eleven generations of the Moy Yat Lineage, from Yim Ving Tsun to Julio Camacho.",
       family: "The history of the Moy Jo Lei Ou Family, founded on March 15, 2003.",
-      centers: "Ving Tsun transmission centers in Rio de Janeiro, online and in Miami.",
+      centers: "Ving Tsun transmission centers in Rio de Janeiro, online and in Sarasota.",
       contact: "Talk to the Moy Jo Lei Ou Family and schedule a visit.",
     },
     captions: {

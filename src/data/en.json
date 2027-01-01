@@ -188,37 +188,6 @@
       "mapQuery": "Shopping Downtown, at Av. Das Américas, 500, Bloco 21 – Sala 218, Barra da Tijuca, Rio de Janeiro"
     },
     {
-      "id": "ipanema",
-      "name": "Ipanema Branch",
-      "about": [
-        "Located in the South Zone of Rio de Janeiro, the Ipanema Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
-      ],
-      "address": "R. Visconde de Pirajá, 580 – Loja 225, Ipanema",
-      "director": "Cláudio Teixeira",
-      "directorLabel": "Nucleus Director",
-      "email": "myvt.nucleoipanema@gmail.com",
-      "phone": "+55 (21) 99963-6988",
-      "place": "Rio de Janeiro, Brazil",
-      "button": "visit",
-      "photo": "ipanema",
-      "mapQuery": "R. Visconde de Pirajá, 580 – Loja 225, Ipanema, Rio de Janeiro"
-    },
-    {
-      "id": "tijuca",
-      "name": "Tijuca Studio",
-      "about": [
-        "Located in the North Zone of Rio de Janeiro, the Tijuca Studio serves as a transmission center for the general public and regular members of the Moy Jo Lei Ou Clan."
-      ],
-      "address": "R. Haddock Lobo, 369 – Sala 501, Tijuca",
-      "director": "Roberto Viana & Rodrigo Moreira",
-      "directorLabel": "Studio Directors",
-      "phone": "+55 (21) 99963-6988",
-      "place": "Rio de Janeiro, Brazil",
-      "button": "visit",
-      "photo": "tijuca",
-      "mapQuery": "R. Haddock Lobo, 369 – Sala 501, Tijuca, Rio de Janeiro"
-    },
-    {
       "id": "remote",
       "name": "Special Access Remote Unit",
       "about": [
@@ -232,16 +201,16 @@
       "photo": "remote"
     },
     {
-      "id": "miami",
-      "name": "Miami Branch",
+      "id": "sarasota",
+      "name": "Sarasota Branch - Immersions in Kung Fu Life",
       "about": [
-        "With the arrival of Senior Master Julio Camacho in Florida, the first United States Transmission Center of the Clan Moy Jo Lei Ou will open in Miami, Florida.",
-        "The Miami Branch will serve as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
+        "With the arrival of Senior Master Julio Camacho in Florida, the first United States Transmission Center of the Clan Moy Jo Lei Ou will open in Sarasota, Florida.",
+        "The Sarasota Branch will serve as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
       "director": "Senior Master Julio Camacho",
       "directorLabel": "Nucleus Director",
       "phone": "+1 (786) 857-1608",
-      "place": "Miami, United States",
+      "place": "Sarasota, United States",
       "button": "previsit"
     }
   ],

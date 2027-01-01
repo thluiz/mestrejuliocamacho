@@ -188,37 +188,6 @@
       "mapQuery": "Shopping Downtown, na Av. das Américas, 500, Bloco 21 – Sala 218, Barra da Tijuca, Rio de Janeiro"
     },
     {
-      "id": "ipanema",
-      "name": "Núcleo Ipanema",
-      "about": [
-        "Situado na Zona Sul do Rio de Janeiro, o Núcleo Ipanema serve como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
-      ],
-      "address": "R. Visconde de Pirajá, 580 – Loja 225, Ipanema",
-      "director": "Cláudio Teixeira",
-      "directorLabel": "Diretor de Núcleo",
-      "email": "myvt.nucleoipanema@gmail.com",
-      "phone": "+55 (21) 99963-6988",
-      "place": "Rio de Janeiro, Brasil",
-      "button": "visit",
-      "photo": "ipanema",
-      "mapQuery": "R. Visconde de Pirajá, 580 – Loja 225, Ipanema, Rio de Janeiro"
-    },
-    {
-      "id": "tijuca",
-      "name": "Estúdio Tijuca",
-      "about": [
-        "Situado na Zona Norte do Rio de Janeiro, o Estúdio Tijuca serve como centro de transmissão para o público geral e membros regulares do Clã Moy Jo Lei Ou."
-      ],
-      "address": "R. Haddock Lobo, 369 – Sala 501, Tijuca",
-      "director": "Roberto Viana & Rodrigo Moreira",
-      "directorLabel": "Diretores de Estúdio",
-      "phone": "+55 (21) 99963-6988",
-      "place": "Rio de Janeiro, Brasil",
-      "button": "visit",
-      "photo": "tijuca",
-      "mapQuery": "R. Haddock Lobo, 369 – Sala 501, Tijuca, Rio de Janeiro"
-    },
-    {
       "id": "remote",
       "name": "Unidade Especial de Acesso Remoto",
       "about": [
@@ -232,16 +201,16 @@
       "photo": "remote"
     },
     {
-      "id": "miami",
-      "name": "Núcleo Miami",
+      "id": "sarasota",
+      "name": "Núcleo Sarasota - Imersões na Vida Kung Fu",
       "about": [
-        "Com a chegada de Mestre Sênior Julio Camacho à Flórida, em breve será aberto o 1º Centro de Transmissão do Clã Moy Jo Lei Ou nos Estados Unidos em Miami, Florida.",
-        "O Núcleo Miami servirá como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
+        "Com a chegada de Mestre Sênior Julio Camacho à Flórida, em breve será aberto o 1º Centro de Transmissão do Clã Moy Jo Lei Ou nos Estados Unidos em Sarasota, Florida.",
+        "O Núcleo Sarasota servirá como centro de transmissão para o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
       "director": "Mestre Sênior Julio Camacho",
       "directorLabel": "Diretor de Núcleo",
       "phone": "+1 (786) 857-1608",
-      "place": "Miami, Estados Unidos",
+      "place": "Sarasota, Estados Unidos",
       "button": "previsit"
     }
   ],
