@@ -71,6 +71,7 @@ Commit messages in English, with no `Co-Authored-By` line.
 
 Texts come from the former site, written in 2020. Update these only with an answer from a person, then remove the line:
 
+- Barra da Tijuca: director, phone and email. The address was updated.
 - Sarasota (formerly Miami): address, director, phone and email. It still says it will open soon.
 - The English name of Sarasota, "Immersions in Kung Fu Life", is our translation.
 - Whether the phones shown for Barra da Tijuca, the remote unit and "Contato direto" change to the new WhatsApp number.
