@@ -75,6 +75,4 @@ Texts come from the former site, written in 2020. Update these only with an answ
 - Timelines end in 2020.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
 - "Four transmission centers" (`home[0]`).
-- Seal of the 7th generation: the former site repeated the 2nd generation seal.
-- Spellings that vary in the source: Chan Wah Sun / Shun, Leung Laan / Lan Gwai, Leonardo Santos dos Reis / dos Santos Reis.
 - Whether the (786) number in Miami uses WhatsApp.
