@@ -175,6 +175,7 @@
       "id": "barra",
       "name": "Centro de Transmissão Barra da Tijuca",
       "shortName": "Barra da Tijuca",
+      "subtitle": "kungfu.rio.br",
       "about": [
         "Situado na Zona Oeste do Rio de Janeiro, o Centro de Transmissão Barra da Tijuca é a Sede do Clã Moy Jo Lei Ou e atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
@@ -186,7 +187,11 @@
       "place": "Rio de Janeiro, Brasil",
       "button": "visit",
       "photo": "barra",
-      "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro"
+      "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro",
+      "link": {
+        "label": "Conheça o espaço",
+        "url": "https://kungfu.rio.br/"
+      }
     },
     {
       "id": "meier",
