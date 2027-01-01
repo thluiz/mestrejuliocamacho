@@ -3,6 +3,7 @@ import "@fontsource-variable/archivo/wdth.css";
 import "../styles/global.css";
 import { getImage } from "astro:assets";
 import { paths, photo, social, ui, type Lang, type PageKey } from "../lib/site";
+import Emblem from "../components/Emblem.astro";
 import Flower from "../components/Flower.astro";
 
 interface Props { lang: Lang; page?: PageKey; title?: string }
@@ -62,7 +63,7 @@ const person = {
     </header>
     <main id="main"><slot /></main>
     <footer class="foot band">
-      <a class="brand" href={paths[lang].home}><Flower /><span>Julio Camacho</span></a>
+      <a class="brand" href={paths[lang].home}><Emblem /><span>Julio Camacho</span></a>
       <nav aria-label={t.nav.contact}>
         {Object.entries(social).map(([n, h]) => <a href={h} rel="noopener">{n}</a>)}
         <a href={paths[lang].contact}>{t.nav.contact}</a>
