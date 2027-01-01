@@ -82,7 +82,4 @@ Texts come from the former site, written in 2020. Update these only with an answ
 - Porto: the text about the center, the subtitle "Códigos Kung Fu" and its link labels.
 - The sentence "O Centro de Transmissão X atende o público geral, ..." of the centers.
 - The English names of the centers ("Porto Branch, Norte, Portugal", "Méier Branch, Rio de Janeiro, Brazil") and the subtitle "Immersions in Kung Fu Life".
-- Timelines, 2021: what the Special Remote Access Unit did that year, and whether it opened then.
-- Timelines, 2024: the spelling of Pedro Corrêa's Kung Fu name ("Moy Lei Yat" in his own posts, "Moy Lei Ya" in the lists of the travel blog).
-- Timelines, 2025: who received a title, which one and when. The entry says only that titles were conferred.
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
