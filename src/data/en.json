@@ -190,6 +190,7 @@
     {
       "id": "porto",
       "name": "Porto Branch",
+      "subtitle": "Códigos Kung Fu",
       "about": [
         "The Porto Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
@@ -205,7 +206,11 @@
       "place": "Norte, Portugal",
       "button": "visit",
       "photo": "porto",
-      "photoAlt": "Family plaque in front of a moss panel and, below, four photos of people together beside the full plaque"
+      "photoAlt": "Family plaque in front of a moss panel and, below, four photos of people together beside the full plaque",
+      "link": {
+        "label": "Visit the website",
+        "url": "https://kungfu.codes/"
+      }
     },
     {
       "id": "sarasota",
