@@ -43,7 +43,9 @@ export const paths: Record<Lang, Record<PageKey, string>> = {
   },
 };
 
-export const whatsapp = "5521999636988";
+export const whatsapp = "351937643301";
+// Centers whose button uses another number, by center id.
+export const centerWhatsapp: Record<string, string> = { miami: "5521999636988" };
 export const social = {
   Instagram: "https://www.instagram.com/myvtmi.im/",
   Facebook: "https://www.facebook.com/myvtmi.im",
@@ -194,5 +196,5 @@ export function photo(name: string): ImageMetadata {
 }
 export const seal = (n: number) => sealFiles[`../assets/seals/${n}.webp`]?.default;
 export const generationPhotos: Record<number, string> = { 8: "ip-man", 9: "moy-yat", 10: "leo-imamura", 11: "portrait-formal" };
-export const waLink = (text: string) => `https://wa.me/${whatsapp}?text=${encodeURIComponent(text)}`;
+export const waLink = (text: string, number = whatsapp) => `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
 export const telLink = (phone: string) => `tel:${phone.replace(/[^+\d]/g, "")}`;

@@ -36,7 +36,7 @@ The first four-digit year in a paragraph becomes its marker, so write "Em 2023, 
 - `photo` is the file name without `.jpg`.
 - A closed center: remove the whole entry from both files.
 
-The phones under "Contato direto" are in `directPhones`. The WhatsApp buttons use one number for every center: `whatsapp` in `src/lib/site.ts`.
+The phones under "Contato direto" are in `directPhones`. The contact form and the WhatsApp buttons use `whatsapp` in `src/lib/site.ts`. `centerWhatsapp`, next to it, gives the button of a center another number, by center `id`; remove the entry to go back to the general one.
 
 **Genealogy:** `genealogy.generations`. Portraits are mapped in `generationPhotos`, in `src/lib/site.ts`.
 
@@ -76,3 +76,4 @@ Texts come from the former site, written in 2020. Update these only with an answ
 - "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
 - "Four transmission centers" (`home[0]`).
 - Whether the (786) number in Miami uses WhatsApp.
+- Whether the Miami button keeps the number in Brazil (`centerWhatsapp` in `src/lib/site.ts`).
