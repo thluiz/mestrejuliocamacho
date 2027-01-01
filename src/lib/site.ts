@@ -16,6 +16,7 @@ export type Center = {
   photoAlt?: string;
   address?: string | string[];
   mapQuery?: string;
+  family?: { name: string; chinese: string };
   director?: string;
   directorLabel?: string;
   email?: string;
@@ -90,6 +91,7 @@ export const ui = {
     helloInfo: (u: string) => `Olá! Gostaria de mais informações. Unidade: ${u}.`,
     direct: "Contato direto",
     address: "Endereço",
+    family: "Família",
     phone: "Telefone",
     email: "Email",
     map: "Ver no mapa",
@@ -159,6 +161,7 @@ export const ui = {
     helloInfo: (u: string) => `Hello! I would like more information. Unit: ${u}.`,
     direct: "Direct contact",
     address: "Address",
+    family: "Family",
     phone: "Phone",
     email: "Email",
     map: "View on map",

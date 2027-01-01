@@ -6,7 +6,7 @@
         "Master Julio Camacho is a Senior Master by the Moy Yat Ving Tsun Martial Intelligence and by the International Moy Yat Ving Tsun Federation, two of the most respected institutions in the world for the transmission and preservation of the Ving Tsun System.",
         "Master Julio Camacho dedicated himself to martial arts for more than 30 years, 28 of those being solely dedicated to the Ving Tsun System. He was part of first group of Qualified Masters from the 11th Generation in Latin America in 2003, and in 2014, the first group of Senior Masters that received the title in all of Brazil.",
         "Between 2006 and 2012, Master Julio Camacho attended various trips to China, participating in travel committees of the Moy Yat Ving Tsun International Federation, representing Brazil and the Moy Yat Sang Clan. The records, research, and interviews of this trip brought a major contribution to the transmission of Ving Tsun in the American Continent.",
-        "Master Julio Camacho is the first leader of a Kung Fu Family in Rio de Janeiro to expand his family to more than one location, having a total of four transmission centers directly under his tutelage.",
+        "Master Julio Camacho is the first leader of a Kung Fu Family in Rio de Janeiro to expand his family to more than one location, having a total of five transmission centers directly under his tutelage.",
         "In 2020, Master Julio Camacho moved to Florida, United States, bringing the Kung Fu of the Moy Yat Sang Great Clan, his master’s Kung Fu Family, back to the country."
       ]
     },
@@ -179,7 +179,7 @@
         "Located in the West Zone of Rio de Janeiro, the Barra da Tijuca Branch is the headquarters of the Moy Jo Lei Ou Clan and serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
       "address": "Blue Sky, at Av. das Américas, 2300, Bloco B – Sala 318, Barra da Tijuca",
-      "director": "Guilherme de Farias",
+      "director": "Guilherme Farias",
       "directorLabel": "Branch Director",
       "email": "contato@juliocamacho.org",
       "phone": "+55 (21) 99963-6988",
@@ -187,6 +187,28 @@
       "button": "visit",
       "photo": "barra",
       "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro"
+    },
+    {
+      "id": "meier",
+      "name": "Méier Branch",
+      "shortName": "Méier",
+      "about": [
+        "The Méier Branch belongs to the Moy Ke Yeuk Family, affiliated with the Instituto Julio Camacho, and serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
+      ],
+      "address": "R. Dias da Cruz, 148 – Sala 303, Méier",
+      "mapQuery": "R. Dias da Cruz, 148, Méier, Rio de Janeiro",
+      "family": {
+        "name": "Moy Ke Yeuk",
+        "chinese": "梅騎鑰"
+      },
+      "director": "Cristiano Goldman",
+      "directorLabel": "Branch Director",
+      "email": "meier@juliocamacho.org",
+      "phone": "+55 (21) 99963-6988",
+      "place": "Rio de Janeiro, Brazil",
+      "button": "visit",
+      "photo": "meier",
+      "photoAlt": "Ving Tsun practice, the family plaque below the stamps of the ancestors, and a portrait at the Méier Branch"
     },
     {
       "id": "porto",
@@ -201,6 +223,10 @@
         "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal"
       ],
       "mapQuery": "Atelier Thilia, Rua Primeiro de Dezembro, 353, Matosinhos, Portugal",
+      "family": {
+        "name": "Moy Chi Yau Si",
+        "chinese": "梅知友士"
+      },
       "director": "Thiago Silva",
       "directorLabel": "Branch Director",
       "email": "portugal@juliocamacho.org",
