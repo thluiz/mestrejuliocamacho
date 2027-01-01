@@ -7,22 +7,17 @@ Website of Julio Camacho (Moy Jo Lei Ou), Ving Tsun Senior Master, in Portuguese
 ```sh
 npm install
 npm run dev      # local server
-npm run check    # type check
+npm run check    # types and content
 npm run build    # output in dist/
 ```
 
 ## Edit
 
-- Page texts: `src/data/pt.json` and `src/data/en.json`. Keep both files with the same structure.
-- Menu, buttons, captions, WhatsApp number and social links: `src/lib/site.ts`.
-- Photos: `src/assets/photos`. Strip EXIF metadata before adding new ones.
-- Domain: `site` in `astro.config.mjs`.
-
-The 7th generation has no seal image because the former site showed the 2nd generation seal in its place. Add `src/assets/seals/7.webp` (ink on a transparent background) and it will appear.
+See [AGENTS.md](AGENTS.md): where each text lives, how to add timeline entries and centers, and what still needs confirmation.
 
 ## Deploy
 
-Cloudflare Pages: build command `npm run build`, output directory `dist`, Node 22 or later. `public/_redirects` maps the old WordPress addresses.
+Cloudflare Pages publishes every push to `main` at https://juliocamacho.org. Build command `npm run build`, output directory `dist`, Node version in `.node-version`. `public/_redirects` maps the old WordPress addresses.
 
 ## Rights
 

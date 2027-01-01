@@ -1,0 +1,80 @@
+# Instructions for agents editing this site
+
+Website of Julio Camacho (Moy Jo Lei Ou), Ving Tsun Senior Master. Live at https://juliocamacho.org. Every push to `main` goes live within a few minutes.
+
+## Before you start
+
+1. Work on a branch and open a pull request. Do not push to `main` unless a person asked for it. Cloudflare Pages publishes a preview for each branch.
+2. Only write facts the person gave you: dates, names, titles, addresses, phones. Never fill a gap with a guess, and never infer a fact from a photo. If something is missing, ask.
+3. Keep the wording of existing texts. Change only what you were asked to change.
+4. Every content change goes into Portuguese and English in the same commit.
+
+## Where things are
+
+| To change | Edit |
+| --- | --- |
+| Page texts, timelines, centers, genealogy | `src/data/pt.json` and `src/data/en.json` |
+| Menu, buttons, captions, page descriptions, WhatsApp number, social links | `src/lib/site.ts` |
+| Photos | `src/assets/photos/*.jpg` |
+| Seals of the generations | `src/assets/seals/<generation>.webp` |
+| Look | `src/styles/global.css` |
+
+The components in `src/components` decide which photo goes where. Content edits do not need them.
+
+## Common tasks
+
+**Timeline of his journey as a master:** `about[2].body`, one paragraph per entry.
+
+**Timeline of the Family:** `family[0].body`. The first paragraph is the introduction; the entries start at the second.
+
+The first four-digit year in a paragraph becomes its marker, so write "Em 2023, ..." / "In 2023, ...". Keep entries in chronological order.
+
+**Centers:** the `centers` list. The page, the contact form and the contact emails all read from it, in this order.
+
+- `id`, `name`, `place` and `about` are required. `button` is `visit`, `online` or `previsit`.
+- `address`, `mapQuery` (the Google Maps search), `director`, `directorLabel`, `email`, `phone` and `photo` are optional. Leave a field out when there is no data.
+- `photo` is the file name without `.jpg`.
+- A closed center: remove the whole entry from both files.
+
+The phones under "Contato direto" are in `directPhones`. The WhatsApp buttons use one number for every center: `whatsapp` in `src/lib/site.ts`.
+
+**Genealogy:** `genealogy.generations`. Portraits are mapped in `generationPhotos`, in `src/lib/site.ts`.
+
+**A new photo:** JPEG, at least 1200 px on the longest side, without EXIF metadata, because this repository is public. Use photos of people only when the person asking confirms they may be published, and take extra care with children.
+
+**A missing seal:** `python tools/extract_seal.py <photo> <generation>`.
+
+## Writing
+
+- Portuguese of Brazil. Write "Ving Tsun", never "Wing Chun".
+- Kung Fu names keep the clan's spelling: Moy Jo Lei Ou, Moy Yat Sang, Moy Lei Wong, Moy Fat Lei.
+- Sober and factual. No slogans, no superlatives that are not in the source, no dashes for effect.
+
+## Check before you finish
+
+```sh
+npm install
+npm run check    # types and content
+npm run build
+```
+
+`npm run build` stops if Portuguese and English are out of step, a timeline entry has no year or is out of order, or a photo is missing. Then open the changed pages with `npm run preview`, in both languages, at phone and desktop width.
+
+Commit messages in English, with no `Co-Authored-By` line.
+
+## Do not change
+
+- The page addresses and `public/_redirects`: old links depend on them.
+- `site` in `astro.config.mjs`. The main domain is juliocamacho.org.
+
+## Waiting for confirmation
+
+Texts come from the former site, written in 2020. Update these only with an answer from a person, then remove the line:
+
+- Addresses, directors, phones and emails of every center. Miami still says it will open soon.
+- Timelines end in 2020.
+- "More than 30 years, 28 of them in Ving Tsun" (`home[0]`) was written in 2020.
+- "Four transmission centers" (`home[0]`).
+- Seal of the 7th generation: the former site repeated the 2nd generation seal.
+- Spellings that vary in the source: Chan Wah Sun / Shun, Leung Laan / Lan Gwai, Leonardo Santos dos Reis / dos Santos Reis.
+- Whether the (786) number in Miami uses WhatsApp.

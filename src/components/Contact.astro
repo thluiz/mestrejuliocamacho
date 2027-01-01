@@ -1,10 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import Photo from "./Photo.astro";
-import { content, telLink, ui, whatsapp, type Lang } from "../lib/site";
+import { centersOf, content, telLink, ui, whatsapp, type Lang } from "../lib/site";
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
-const centers = content[lang].centers;
+const centers = centersOf(lang);
 ---
 <Base lang={lang} page="contact" title={t.nav.contact}>
   <section class="band split title">
@@ -22,9 +22,8 @@ const centers = content[lang].centers;
       <Photo name="barra" alt={t.captions.practice} eager />
       <h2>{t.direct}</h2>
       <dl>
-        <dt>Rio de Janeiro</dt><dd><a href={telLink(centers[0].phone)}>{centers[0].phone}</a></dd>
-        <dt>Miami</dt><dd><a href={telLink(centers[4].phone)}>{centers[4].phone}</a></dd>
-        {centers.filter((c) => "email" in c && c.email).map((c) => <><dt>{c.name}</dt><dd><a href={`mailto:${(c as { email: string }).email}`}>{(c as { email: string }).email}</a></dd></>)}
+        {content[lang].directPhones.map((d) => <><dt>{d.label}</dt><dd><a href={telLink(d.phone)}>{d.phone}</a></dd></>)}
+        {centers.filter((c) => c.email).map((c) => <><dt>{c.name}</dt><dd><a href={`mailto:${c.email}`}>{c.email}</a></dd></>)}
       </dl>
     </div>
   </section>

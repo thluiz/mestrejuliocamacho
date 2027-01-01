@@ -5,9 +5,10 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "npm run check:content && astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "npm run check:content && astro check",
+    "check:content": "node tools/check-content.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",

@@ -181,7 +181,11 @@
       "director": "Guilherme de Farias",
       "directorLabel": "Nucleus Director",
       "email": "myvt.nucleobarra@gmail.com",
-      "phone": "+55 (21) 99963-6988"
+      "phone": "+55 (21) 99963-6988",
+      "place": "Rio de Janeiro, Brazil",
+      "button": "visit",
+      "photo": "barra",
+      "mapQuery": "Shopping Downtown, at Av. Das Américas, 500, Bloco 21 – Sala 218, Barra da Tijuca, Rio de Janeiro"
     },
     {
       "id": "ipanema",
@@ -193,7 +197,11 @@
       "director": "Cláudio Teixeira",
       "directorLabel": "Nucleus Director",
       "email": "myvt.nucleoipanema@gmail.com",
-      "phone": "+55 (21) 99963-6988"
+      "phone": "+55 (21) 99963-6988",
+      "place": "Rio de Janeiro, Brazil",
+      "button": "visit",
+      "photo": "ipanema",
+      "mapQuery": "R. Visconde de Pirajá, 580 – Loja 225, Ipanema, Rio de Janeiro"
     },
     {
       "id": "tijuca",
@@ -204,7 +212,11 @@
       "address": "R. Haddock Lobo, 369 – Sala 501, Tijuca",
       "director": "Roberto Viana & Rodrigo Moreira",
       "directorLabel": "Studio Directors",
-      "phone": "+55 (21) 99963-6988"
+      "phone": "+55 (21) 99963-6988",
+      "place": "Rio de Janeiro, Brazil",
+      "button": "visit",
+      "photo": "tijuca",
+      "mapQuery": "R. Haddock Lobo, 369 – Sala 501, Tijuca, Rio de Janeiro"
     },
     {
       "id": "remote",
@@ -214,7 +226,10 @@
       ],
       "director": "Thiago Silva",
       "directorLabel": "Unit Director",
-      "phone": "+55 (21) 99963-6988"
+      "phone": "+55 (21) 99963-6988",
+      "place": "Online",
+      "button": "online",
+      "photo": "remote"
     },
     {
       "id": "miami",
@@ -225,7 +240,9 @@
       ],
       "director": "Senior Master Julio Camacho",
       "directorLabel": "Nucleus Director",
-      "phone": "+1 (786) 857-1608"
+      "phone": "+1 (786) 857-1608",
+      "place": "Miami, United States",
+      "button": "previsit"
     }
   ],
   "about": [
@@ -310,6 +327,16 @@
         "After completing the Traditional Program of the Ving Tsun System and going through the Master Titling ceremony, the practitioner becomes an authentic Ving Tsun Master.",
         "In order to learn the Ving Tsun System, the practitioner must find a traditional school led by a Ving Tsun Kung Fu Master, with knowledge to guide the disciple on the correct path of art."
       ]
+    }
+  ],
+  "directPhones": [
+    {
+      "label": "Rio de Janeiro",
+      "phone": "+55 (21) 99963-6988"
+    },
+    {
+      "label": "Miami",
+      "phone": "+1 (786) 857-1608"
     }
   ]
 }

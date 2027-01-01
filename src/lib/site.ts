@@ -4,7 +4,23 @@ import en from "../data/en.json";
 export type Lang = "pt" | "en";
 export type PageKey = "home" | "about" | "vingtsun" | "genealogy" | "family" | "centers" | "contact";
 
+export type Center = {
+  id: string;
+  name: string;
+  place: string;
+  about: string[];
+  button: "visit" | "online" | "previsit";
+  photo?: string;
+  address?: string;
+  mapQuery?: string;
+  director?: string;
+  directorLabel?: string;
+  email?: string;
+  phone?: string;
+};
+
 export const content = { pt, en };
+export const centersOf = (lang: Lang) => content[lang].centers as Center[];
 
 export const paths: Record<Lang, Record<PageKey, string>> = {
   pt: {
@@ -66,8 +82,6 @@ export const ui = {
     email: "Email",
     map: "Ver no mapa",
     centersTitle: "Centros de Transmissão da Família Moy Jo Lei Ou",
-    brazil: "Brasil",
-    usa: "Estados Unidos",
     vtTitle: "A arte marcial para a luta do dia a dia",
     notFound: "Página não encontrada",
     notFoundText: "O endereço pode ter mudado com o novo site.",
@@ -134,8 +148,6 @@ export const ui = {
     email: "Email",
     map: "View on map",
     centersTitle: "Transmission Centers of the Moy Jo Lei Ou Family",
-    brazil: "Brazil",
-    usa: "United States",
     vtTitle: "The martial art for the everyday fight",
     notFound: "Page not found",
     notFoundText: "The address may have changed with the new site.",
