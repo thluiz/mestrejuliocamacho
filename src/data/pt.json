@@ -222,7 +222,9 @@
       "link": {
         "label": "Conheça as imersões",
         "url": "https://viagens.juliocamacho.org/search/label/Imers%C3%A3o"
-      }
+      },
+      "photo": "sarasota",
+      "photoAlt": "Retrato de grupo em traje formal, com placas de madeira com caracteres chineses e o emblema da flor de ameixeira"
     },
     {
       "id": "remote",
