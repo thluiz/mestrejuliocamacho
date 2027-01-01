@@ -1,0 +1,22 @@
+---
+import Base from "../layouts/Base.astro";
+import Photo from "./Photo.astro";
+import Join from "./Join.astro";
+import { content, ui, type Lang } from "../lib/site";
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const [intro, ...programs] = content[lang].vingtsun;
+const pics = ["fundamental", "experiential", "traditional"];
+---
+<Base lang={lang} page="vingtsun" title="Ving Tsun">
+  <section class="red opener">
+    <div class="band"><span class="glyph" lang="zh-Hant" aria-hidden="true">詠春</span><div><h1>{t.vtTitle}</h1><p class="lead">{intro.body[0]}</p></div></div>
+  </section>
+  {programs.map((s, i) => (
+    <section class:list={["band split", { flip: i % 2 }]}>
+      <div><h2>{s.title}</h2>{s.body.map((p) => <p>{p}</p>)}</div>
+      <Photo name={pics[i]} alt={t.captions.practice} />
+    </section>
+  ))}
+  <Join lang={lang} />
+</Base>

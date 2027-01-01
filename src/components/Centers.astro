@@ -1,0 +1,29 @@
+---
+import Base from "../layouts/Base.astro";
+import Photo from "./Photo.astro";
+import { content, telLink, ui, waLink, type Lang } from "../lib/site";
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+type Center = { id: string; name: string; about: string[]; address?: string; director?: string; directorLabel?: string; email?: string; phone?: string };
+const centers = content[lang].centers as Center[];
+---
+<Base lang={lang} page="centers" title={t.nav.centers}>
+  <section class="band title"><h1>{t.centersTitle}</h1></section>
+  {centers.map((c, i) => (
+    <section class:list={["band split center", { flip: i % 2, solo: c.id === "miami" }]} id={c.id}>
+      <div>
+        <span class="gen">{c.id === "miami" ? `Miami, ${t.usa}` : c.id === "remote" ? "Online" : `Rio de Janeiro, ${t.brazil}`}</span>
+        <h2>{c.name}</h2>
+        {c.about.map((p) => <p>{p}</p>)}
+        <dl>
+          {c.address && <><dt>{t.address}</dt><dd>{c.address}<br /><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.address + ", Rio de Janeiro")}`} rel="noopener">{t.map}</a></dd></>}
+          <dt>{c.directorLabel}</dt><dd>{c.director}</dd>
+          {c.email && <><dt>{t.email}</dt><dd><a href={`mailto:${c.email}`}>{c.email}</a></dd></>}
+          {c.phone && <><dt>{t.phone}</dt><dd><a href={telLink(c.phone)}>{c.phone}</a></dd></>}
+        </dl>
+        <a class="btn" href={waLink(t.helloUnit(c.name))} rel="noopener">{c.id === "remote" ? t.online : c.id === "miami" ? t.previsit : t.visit}</a>
+      </div>
+      {c.id !== "miami" && <Photo name={c.id} alt={c.name} />}
+    </section>
+  ))}
+</Base>

@@ -1,0 +1,10 @@
+---
+import Base from "../layouts/Base.astro";
+import { ui } from "../lib/site";
+---
+<Base lang="pt" title={ui.pt.notFound}>
+  <section class="band title">
+    <h1>{ui.pt.notFound}</h1><p class="lead">{ui.pt.notFoundText}</p>
+    <p><a class="btn" href="/">{ui.pt.backHome}</a> <a class="link" href="/en/" lang="en">{ui.en.backHome}</a></p>
+  </section>
+</Base>

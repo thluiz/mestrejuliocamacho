@@ -1,0 +1,24 @@
+---
+import Base from "../layouts/Base.astro";
+import Photo from "./Photo.astro";
+import Join from "./Join.astro";
+import Timeline from "./Timeline.astro";
+import { content, ui, type Lang } from "../lib/site";
+const { lang } = Astro.props as { lang: Lang };
+const c = ui[lang].captions;
+const [s] = content[lang].family;
+---
+<Base lang={lang} page="family" title={s.title}>
+  <section class="band split title">
+    <div><h1>{s.title}</h1><p class="lead">{s.body[0]}</p></div>
+    <Photo name="family-audience" alt={c.group} eager />
+  </section>
+  <section class="band split story">
+    <Timeline items={s.body.slice(1)} />
+    <div class="stack">
+      <Photo name="family-2020" alt={c.group} />
+      <div class="pair"><Photo name="moy-lei-wong" alt="Moy Lei Wong" caption /><Photo name="moy-fat-lei" alt="Moy Fat Lei" caption /></div>
+    </div>
+  </section>
+  <Join lang={lang} />
+</Base>

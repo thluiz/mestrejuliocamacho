@@ -1,0 +1,13 @@
+---
+// A generation's mark: portrait when there is one, otherwise the seal, otherwise its number.
+import { Image } from "astro:assets";
+import { generationPhotos, photo, seal, ui, type Lang } from "../lib/site";
+interface Props { n: number; name: string; lang: Lang; size?: number }
+const { n, name, lang, size = 320 } = Astro.props;
+const c = ui[lang].captions;
+const portrait = generationPhotos[n];
+const stamp = seal(n);
+---
+{portrait ? <Image class="mark photo" src={photo(portrait)} alt={c.photo(name)} width={size} height={size} fit="cover" position="top" />
+  : stamp ? <span class="mark seal" role="img" aria-label={c.seal(name)} style={`--seal:url("${stamp.src}")`}></span>
+  : <span class="mark blank" aria-hidden="true">{n}</span>}

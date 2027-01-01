@@ -1,0 +1,14 @@
+---
+import Photo from "./Photo.astro";
+import { paths, ui, type Lang } from "../lib/site";
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+---
+<section class="join">
+  <Photo name="family-group" alt={t.captions.group} sizes="100vw" />
+  <div class="band">
+    <h2>{t.join}</h2>
+    <p>{t.joinText}</p>
+    <a class="btn" href={paths[lang].contact}>{t.visit}</a>
+  </div>
+</section>

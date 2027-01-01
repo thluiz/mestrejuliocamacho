@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import Photo from "./Photo.astro";
+import Mark from "./Mark.astro";
+import Join from "./Join.astro";
+import { content, ui, type Lang } from "../lib/site";
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const { intro, generations } = content[lang].genealogy;
+const together: Record<number, [string, string]> = { 9: ["ipman-moyyat", t.captions.im], 10: ["moyyat-imamura", t.captions.mi], 11: ["imamura-camacho", t.captions.ic] };
+---
+<Base lang={lang} page="genealogy" title={t.lineage}>
+  <section class="band split title">
+    <div><h1>{t.lineage}</h1>{intro.body.slice(0, 2).map((p, i) => <p class={i ? undefined : "lead"}>{p}</p>)}</div>
+    <Photo name="ancestral-table" alt={t.captions.moyyat} eager />
+  </section>
+  <ol class="band line">
+    {generations.map((g) => (
+      <li id={`g${g.n}`}>
+        <div class="who"><Mark n={g.n} name={g.name} lang={lang} size={480} /></div>
+        <div>
+          <span class="gen">{t.generation(g.n)}</span>
+          <h2>{g.name}{g.kungFuName && <small>{g.kungFuName}</small>}</h2>
+          {g.body.map((p) => <p>{p}</p>)}
+          {together[g.n] && <Photo name={together[g.n][0]} alt={together[g.n][1]} caption class="together" />}
+        </div>
+      </li>
+    ))}
+  </ol>
+  <Join lang={lang} />
+</Base>

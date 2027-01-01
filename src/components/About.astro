@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+import Photo from "./Photo.astro";
+import Join from "./Join.astro";
+import Timeline from "./Timeline.astro";
+import { content, ui, type Lang } from "../lib/site";
+const { lang } = Astro.props as { lang: Lang };
+const c = ui[lang].captions;
+const [intro, disciple, master] = content[lang].about;
+---
+<Base lang={lang} page="about" title={intro.title}>
+  <section class="band split title">
+    <div><h1>{intro.title}</h1><p class="lead">{intro.body[0]}</p>{intro.body.slice(1).map((p) => <p>{p}</p>)}</div>
+    <Photo name="childhood" alt={c.childhood} caption eager />
+  </section>
+  <section class="band">
+    <h2>{disciple.title}</h2>
+    <div class="cols">{disciple.body.map((p) => <p>{p}</p>)}</div>
+    <div class="gallery">
+      <Photo name="dayton-1998" alt={c.dayton} caption />
+      <Photo name="ceremony-2003" alt={c.ceremony} caption />
+      <Photo name="china" alt={c.china} caption />
+    </div>
+  </section>
+  <section class="band split story">
+    <div><h2>{master.title}</h2><Timeline items={master.body} /></div>
+    <div class="stack"><Photo name="portrait-smile" alt={c.smile} /><Photo name="fifty-years" alt={c.fifty} caption /></div>
+  </section>
+  <Join lang={lang} />
+</Base>

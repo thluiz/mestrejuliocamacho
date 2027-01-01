@@ -1,0 +1,42 @@
+---
+import Base from "../layouts/Base.astro";
+import Photo from "./Photo.astro";
+import Mark from "./Mark.astro";
+import Join from "./Join.astro";
+import { content, paths, ui, type Lang } from "../lib/site";
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const [bio, vt, kungfu, mi] = content[lang].home;
+const pics = [["ip-man", t.captions.ipman], ["ny-school", t.captions.ny], ["moy-yat-seated", t.captions.moyyat]];
+---
+<Base lang={lang} page="home">
+  <section class="hero">
+    <div class="copy">
+      <h1>Julio Camacho</h1>
+      <p class="role">{t.role}</p>
+      <div class="name"><strong>{t.kungFuName}</strong><p>{t.kungFuMeaning}</p></div>
+      <div class="acts"><a class="btn" href={paths[lang].contact}>{t.visit}</a><a class="link" href={paths[lang].about}>{t.readBio}</a></div>
+    </div>
+    <Photo name="portrait" alt={t.captions.portrait} eager sizes="(max-width: 800px) 100vw, 50vw" />
+  </section>
+  <section class="band bio">
+    <h2>{bio.title}</h2>
+    <p class="lead">{bio.body[0]}</p>
+    <div class="cols">{bio.body.slice(1).map((p) => <p>{p}</p>)}</div>
+  </section>
+  <section class="red lineage">
+    <div class="band head"><h2>{t.lineage}</h2><a class="link" href={paths[lang].genealogy}>{t.lineageAll}</a></div>
+    <ol tabindex="0" aria-label={t.lineage}>
+      {content[lang].genealogy.generations.map((g) => (
+        <li><a href={`${paths[lang].genealogy}#g${g.n}`}><Mark n={g.n} name={g.name} lang={lang} /><span>{t.generation(g.n)}</span><strong>{g.name}</strong></a></li>
+      ))}
+    </ol>
+  </section>
+  {[vt, kungfu, mi].map((s, i) => (
+    <section class:list={["band split", { flip: i % 2 }]}>
+      <div><h2>{s.title}</h2>{s.body.map((p) => <p>{p}</p>)}{i === 0 && <p><a class="link" href={paths[lang].vingtsun}>Ving Tsun</a></p>}</div>
+      <Photo name={pics[i][0]} alt={pics[i][1]} caption />
+    </section>
+  ))}
+  <Join lang={lang} />
+</Base>

@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+import Photo from "./Photo.astro";
+import { content, telLink, ui, whatsapp, type Lang } from "../lib/site";
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const centers = content[lang].centers;
+---
+<Base lang={lang} page="contact" title={t.nav.contact}>
+  <section class="band split title">
+    <div>
+      <h1>{t.contactTitle}</h1>
+      <p class="lead">{t.contactIntro}</p>
+      <form id="contact" action={`https://wa.me/${whatsapp}`} method="get" data-number={whatsapp} data-hello={t.hello("{name}", "{unit}")}>
+        <label for="c-name">{t.fName}</label><input id="c-name" autocomplete="name" required />
+        <label for="c-unit">{t.fUnit}</label><select id="c-unit">{centers.map((c) => <option>{c.name}</option>)}</select>
+        <label for="c-msg">{t.fMsg}</label><textarea id="c-msg" rows="4"></textarea>
+        <button class="btn">{t.fSend}</button>
+      </form>
+    </div>
+    <div class="stack">
+      <Photo name="barra" alt={t.captions.practice} eager />
+      <h2>{t.direct}</h2>
+      <dl>
+        <dt>Rio de Janeiro</dt><dd><a href={telLink(centers[0].phone)}>{centers[0].phone}</a></dd>
+        <dt>Miami</dt><dd><a href={telLink(centers[4].phone)}>{centers[4].phone}</a></dd>
+        {centers.filter((c) => "email" in c && c.email).map((c) => <><dt>{c.name}</dt><dd><a href={`mailto:${(c as { email: string }).email}`}>{(c as { email: string }).email}</a></dd></>)}
+      </dl>
+    </div>
+  </section>
+</Base>
+<script>
+  const form = document.querySelector<HTMLFormElement>("#contact");
+  const val = (id: string) => document.querySelector<HTMLInputElement>(`#${id}`)!.value.trim();
+  form?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const hello = form.dataset.hello!.replace("{name}", () => val("c-name")).replace("{unit}", () => val("c-unit"));
+    const text = [hello, val("c-msg")].filter(Boolean).join("\n\n");
+    window.location.href = `https://wa.me/${form.dataset.number}?text=${encodeURIComponent(text)}`;
+  });
+</script>

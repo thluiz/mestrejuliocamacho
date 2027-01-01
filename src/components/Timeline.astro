@@ -1,0 +1,8 @@
+---
+// Paragraphs that carry a year become timeline entries marked by that year.
+const { items } = Astro.props as { items: string[] };
+const rows = items.map((text) => ({ text, year: text.match(/\b(?:19|20)\d\d\b/)?.[0] }));
+---
+<ol class="timeline">
+  {rows.map(({ text, year }) => <li><b aria-hidden="true">{year}</b><p>{text}</p></li>)}
+</ol>
