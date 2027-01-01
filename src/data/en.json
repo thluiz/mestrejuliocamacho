@@ -175,6 +175,7 @@
       "id": "barra",
       "name": "Barra da Tijuca Branch",
       "shortName": "Barra da Tijuca",
+      "subtitle": "kungfu.rio.br",
       "about": [
         "Located in the West Zone of Rio de Janeiro, the Barra da Tijuca Branch is the headquarters of the Moy Jo Lei Ou Clan and serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
@@ -186,7 +187,11 @@
       "place": "Rio de Janeiro, Brazil",
       "button": "visit",
       "photo": "barra",
-      "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro"
+      "mapQuery": "Blue Sky, Av. das Américas, 2300, Barra da Tijuca, Rio de Janeiro",
+      "link": {
+        "label": "Visit the website (in Portuguese)",
+        "url": "https://kungfu.rio.br/"
+      }
     },
     {
       "id": "meier",
