@@ -42,7 +42,7 @@ The `phone` of a center is also its WhatsApp: the button and the contact form se
 
 **Genealogy:** `genealogy.generations`. Portraits are mapped in `generationPhotos`, in `src/lib/site.ts`.
 
-**A new photo:** JPEG, at least 1200 px on the longest side, without EXIF metadata, because this repository is public. Use photos of people only when the person asking confirms they may be published, and take extra care with children.
+**A new photo:** JPEG, at least 1200 px on the longest side, without EXIF metadata, because this repository is public. Use photos of people only when the person asking confirms they may be published, and take extra care with children. Photos sent by the site owner come from the family's own collection and may be published.
 
 **A missing seal:** `python tools/extract_seal.py <photo> <generation>`.
 
