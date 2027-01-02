@@ -4,7 +4,7 @@ import { photo } from "../lib/site";
 interface Props { name: string; alt: string; caption?: boolean | string; sizes?: string; class?: string; eager?: boolean }
 const { name, alt, caption, sizes = "(max-width: 800px) 92vw, 46vw", class: cls, eager } = Astro.props;
 const src = photo(name);
-const widths = [320, 480, 640, 900, 1280].filter((w) => w < src.width).concat(src.width);
+const widths = [320, 480, 640, 900, 1280, 1920].filter((w) => w < src.width).concat(src.width);
 ---
 <figure class={cls}>
   <Picture src={src} alt={alt} widths={widths} sizes={sizes} formats={["avif", "webp"]} loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : undefined} />

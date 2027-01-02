@@ -151,12 +151,20 @@ input, select, textarea { width: 100%; min-height: 50px; padding: 12px 14px; fon
 select { text-overflow: ellipsis; }
 form .btn { justify-self: start; margin-top: 16px; }
 
+/* The photo is the background. Its height keeps the faces above the text, and the fade starts 72px above the text. */
 .join { position: relative; display: grid; background: #120a08; color: #fff; }
 .join > * { grid-area: 1 / 1; }
-.join img { width: 100%; height: clamp(420px, 56vw, 720px); object-fit: cover; object-position: 50% 40%; }
-.join figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #120a08ee 5%, #120a0866 42%, transparent 70%); }
-.join > div { position: relative; align-self: end; padding-block: 40px 56px; }
+.join img { width: 100%; height: clamp(500px, 46.67vw, 1000px); object-fit: cover; object-position: 50% 0; }
+.join .band { position: relative; align-self: end; padding-block: 72px clamp(36px, 4vw, 56px); background: linear-gradient(0deg, #120a08f2, #120a08b3 calc(100% - 72px), transparent); }
 .join h2 { max-width: 18ch; margin-bottom: 0.3em; }
+/* Below 1072px the background would cut the people at the sides: whole photo, and the text below it. */
+@media (width < 1072px) {
+  .join { display: block; }
+  .join figure { position: relative; }
+  .join img { height: auto; }
+  .join figure::after { content: ""; position: absolute; inset: auto 0 -1px; height: 14%; background: linear-gradient(0deg, #120a08, transparent); }
+  .join .band { padding-top: 20px; background: none; }
+}
 
 .foot { display: grid; grid-template-columns: 1fr auto auto; align-items: start; gap: 40px clamp(32px, 7vw, 112px); padding-block: 64px 32px; }
 .foot .brand { justify-self: start; margin: 0; }
