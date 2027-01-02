@@ -181,7 +181,6 @@
         {
           "id": "2015",
           "title": "2015",
-          "text": "Duas novas famílias",
           "photos": [
             {
               "photo": "moy-lei-wong",
@@ -195,13 +194,11 @@
         },
         {
           "id": "2024-us",
-          "title": "2024, Estados Unidos",
-          "text": "Cinco novas famílias"
+          "title": "2024, Estados Unidos"
         },
         {
           "id": "2024-br",
-          "title": "2024, Brasil",
-          "text": "Quatro novas famílias"
+          "title": "2024, Brasil"
         }
       ]
     }

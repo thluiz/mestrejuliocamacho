@@ -181,7 +181,6 @@
         {
           "id": "2015",
           "title": "2015",
-          "text": "Two new families",
           "photos": [
             {
               "photo": "moy-lei-wong",
@@ -195,13 +194,11 @@
         },
         {
           "id": "2024-us",
-          "title": "2024, United States",
-          "text": "Five new families"
+          "title": "2024, United States"
         },
         {
           "id": "2024-br",
-          "title": "2024, Brazil",
-          "text": "Four new families"
+          "title": "2024, Brazil"
         }
       ]
     }
