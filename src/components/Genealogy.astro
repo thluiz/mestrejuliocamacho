@@ -3,10 +3,12 @@ import Base from "../layouts/Base.astro";
 import Photo from "./Photo.astro";
 import Mark from "./Mark.astro";
 import Join from "./Join.astro";
-import { content, ui, type Lang } from "../lib/site";
+import Masters from "./Masters.astro";
+import { content, mastersOf, ui, type Lang } from "../lib/site";
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
-const { intro, generations } = content[lang].genealogy;
+const { intro, generations, titled } = content[lang].genealogy;
+const next = generations.length + 1;
 const together: Record<number, [string, string]> = { 9: ["ipman-moyyat", t.captions.im], 10: ["moyyat-imamura", t.captions.mi], 11: ["imamura-camacho", t.captions.ic] };
 ---
 <Base lang={lang} page="genealogy" title={t.lineage}>
@@ -26,6 +28,17 @@ const together: Record<number, [string, string]> = { 9: ["ipman-moyyat", t.capti
         </div>
       </li>
     ))}
+    <li id={`g${next}`}>
+      <div class="who"><Mark n={next} name={titled.name} lang={lang} /></div>
+      <div class="titled">
+        <span class="gen">{t.generation(next)}</span>
+        <h2>{titled.name}</h2>
+        {titled.groups.map((g) => <><p>{g.text}</p><Masters people={mastersOf(lang).filter((m) => m.titled === g.year)} /></>)}
+        <div class="trio">
+          {titled.photos.map((p, i) => <Photo name={p.photo} alt={p.photoAlt ?? p.caption} caption={p.caption} sizes={i ? "310px" : "(max-width: 800px) 92vw, 620px"} />)}
+        </div>
+      </div>
+    </li>
   </ol>
   <Join lang={lang} />
 </Base>

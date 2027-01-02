@@ -30,7 +30,7 @@ The components in `src/components` decide which photo goes where. Content edits 
 
 The first four-digit year in a paragraph becomes its marker, so write "Em 2023, ..." / "In 2023, ...". Keep entries in chronological order.
 
-**Photo and list of the Masters of the Clan (December 2024):** `family[0].masters`. `chinese` has the characters of the Kung Fu name, the same in both languages. `link` is optional for each person, only for who has a website, and goes on the name: `title` says where it goes and `url` is the address, one for each language. Keep the list in order of seniority: it matters to the owner. The list does not say who is where in the photo.
+**Photo and list of the Masters of the Clan (December 2024):** `family[0].masters`. The 12th generation, in the genealogy, uses the same list. `chinese` has the characters of the Kung Fu name, the same in both languages. `titled` is the year of the title. `link` is optional for each person, only for who has a website, and goes on the name: `title` says where it goes and `url` is the address, one for each language. Keep the list in order of seniority: it matters to the owner. The list does not say who is where in the photo.
 
 **Centers:** the `centers` list. The page, the contact form and the contact emails all read from it, in this order.
 
@@ -45,7 +45,7 @@ The first four-digit year in a paragraph becomes its marker, so write "Em 2023, 
 
 The `phone` of a center is also its WhatsApp: the button and the contact form send the message to it. `whatsapp` in `src/lib/site.ts` is the general number, used when a center has no phone. The phones under "Contato direto" are in `directPhones`.
 
-**Genealogy:** `genealogy.generations`. Portraits are mapped in `generationPhotos`, in `src/lib/site.ts`.
+**Genealogy:** `genealogy.generations`. Portraits are mapped in `generationPhotos`, in `src/lib/site.ts`. The last block, the 12th generation, is `genealogy.titled`: one text for each year and the photos. Its names come from `family[0].masters`. Do not write what is on the plaques of the photo, nor who is who.
 
 **A new photo:** JPEG, at least 1200 px on the longest side, without EXIF metadata, because this repository is public. Use photos of people only when the person asking confirms they may be published, and take extra care with children. Photos sent by the site owner come from the family's own collection and may be published.
 

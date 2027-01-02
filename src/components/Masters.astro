@@ -1,0 +1,11 @@
+---
+// List of Masters: name, Kung Fu name and characters. The line is a link for who has a website.
+import type { Master } from "../lib/site";
+const { people } = Astro.props as { people: Master[] };
+---
+<ul class="masters">
+  {people.map((m) => {
+    const line = <>{m.name}, {m.kungFuName}&nbsp;- <span lang="zh-Hant">{m.chinese}</span></>;
+    return <li>{m.link ? <a href={m.link.url} title={m.link.title} rel="noopener">{line}</a> : line}</li>;
+  })}
+</ul>

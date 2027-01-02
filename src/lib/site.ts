@@ -24,11 +24,21 @@ export type Center = {
   link?: { label: string; url: string };
 };
 
+export type Master = {
+  name: string;
+  kungFuName: string;
+  chinese: string;
+  titled: number;
+  link?: { title: string; url: string };
+};
+
 export const content = { pt, en };
 // Title of a center: short name plus location. The online unit has no location to add.
 // Non-breaking spaces keep "Rio de Janeiro" on one line.
 export const fullName = (c: Center) => (c.button === "online" ? c.name : `${c.name}, ${c.place.replace(/(?<!,) /g, "\u00a0")}`);
 export const centersOf = (lang: Lang) => content[lang].centers as Center[];
+
+export const mastersOf = (lang: Lang) => content[lang].family[0].masters.people as Master[];
 
 export const paths: Record<Lang, Record<PageKey, string>> = {
   pt: {
