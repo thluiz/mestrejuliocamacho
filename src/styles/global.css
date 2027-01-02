@@ -157,6 +157,14 @@ form .btn { justify-self: start; margin-top: 16px; }
 .join img { width: 100%; height: clamp(500px, 46.67vw, 1000px); object-fit: cover; object-position: 50% 0; }
 .join .band { position: relative; align-self: end; padding-block: 72px clamp(36px, 4vw, 56px); background: linear-gradient(0deg, #120a08f2, #120a08b3 calc(100% - 72px), transparent); }
 .join h2 { max-width: 18ch; margin-bottom: 0.3em; }
+/* Below 1072px the background would cut the people at the sides: whole photo, and the text below it. */
+@media (width < 1072px) {
+  .join { display: block; }
+  .join figure { position: relative; }
+  .join img { height: auto; }
+  .join figure::after { content: ""; position: absolute; inset: auto 0 -1px; height: 14%; background: linear-gradient(0deg, #120a08, transparent); }
+  .join .band { padding-top: 20px; background: none; }
+}
 
 .foot { display: grid; grid-template-columns: 1fr auto auto; align-items: start; gap: 40px clamp(32px, 7vw, 112px); padding-block: 64px 32px; }
 .foot .brand { justify-self: start; margin: 0; }
