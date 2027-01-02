@@ -30,6 +30,18 @@ for (const [name, pick] of [["about[2]", (d) => d.about[2].body], ["family[0]", 
   if (String(years.pt) !== String(years.en)) fail(`${name}: years differ, pt ${years.pt} / en ${years.en}`);
 }
 
+// New Masters of the Family: same people in both languages, existing photo and center anchors.
+const masters = (d) => d.family[0].masters;
+const people = (d) => masters(d).people.map((m) => `${m.name}, ${m.kungFuName}${m.link ? " (link)" : ""}`);
+if (String(people(pt)) !== String(people(en))) fail("family[0].masters: people differ between pt and en");
+for (const [lang, d] of [["pt", pt], ["en", en]]) {
+  if (!existsSync(`src/assets/photos/${masters(d).photo}.jpg`)) fail(`family[0].masters (${lang}): photo ${masters(d).photo}.jpg not found`);
+  for (const { name, link } of masters(d).people) {
+    const anchor = link?.url.startsWith("/") && link.url.split("#")[1];
+    if (anchor && !d.centers.some((c) => c.id === anchor)) fail(`family[0].masters (${lang}): ${name} links to unknown center "${anchor}"`);
+  }
+}
+
 const generations = (d) => d.genealogy.generations.map((g) => g.n);
 if (String(generations(pt)) !== String(generations(en))) fail("genealogy: generations differ between pt and en");
 
