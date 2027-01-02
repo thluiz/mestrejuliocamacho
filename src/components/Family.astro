@@ -3,7 +3,8 @@ import Base from "../layouts/Base.astro";
 import Photo from "./Photo.astro";
 import Join from "./Join.astro";
 import Timeline from "./Timeline.astro";
-import { content, ui, type Lang } from "../lib/site";
+import Masters from "./Masters.astro";
+import { content, mastersOf, ui, type Lang } from "../lib/site";
 const { lang } = Astro.props as { lang: Lang };
 const c = ui[lang].captions;
 const [s] = content[lang].family;
@@ -19,12 +20,7 @@ const [s] = content[lang].family;
       <Photo name="family-2020" alt={c.group} />
       <div>
         <Photo name={s.masters.photo} alt={s.masters.photoAlt} caption={s.masters.caption} />
-        <ul class="masters">
-          {s.masters.people.map((m) => {
-            const line = <>{m.name}, {m.kungFuName}&nbsp;- <span lang="zh-Hant">{m.chinese}</span></>;
-            return <li>{m.link ? <a href={m.link.url} title={m.link.title} rel="noopener">{line}</a> : line}</li>;
-          })}
-        </ul>
+        <Masters people={mastersOf(lang)} />
       </div>
     </div>
   </section>

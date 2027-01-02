@@ -168,7 +168,35 @@
           "In 2020, at the request of his master, Julio Camacho goes to the United States and brings with him the legacy of Ving Tsun."
         ]
       }
-    ]
+    ],
+    "titled": {
+      "name": "Titled Masters",
+      "groups": [
+        {
+          "year": 2015,
+          "text": "In 2015, Julio Camacho titled the first Masters of 12th generation in Latin America:"
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, he titled nine more Masters:"
+        }
+      ],
+      "photos": [
+        {
+          "photo": "mestres-2024-placas",
+          "caption": "Titling of 2024, with Leo Imamura and Julio Camacho",
+          "photoAlt": "Leo Imamura, Julio Camacho and the nine Masters titled in 2024, who hold plaques"
+        },
+        {
+          "photo": "moy-lei-wong",
+          "caption": "Moy Lei Wong, 2015"
+        },
+        {
+          "photo": "moy-fat-lei",
+          "caption": "Moy Fat Lei, 2015"
+        }
+      ]
+    }
   },
   "centers": [
     {
@@ -345,27 +373,32 @@
           {
             "name": "Leonardo Reis",
             "kungFuName": "Moy Lei Wong",
-            "chinese": "梅利王"
+            "chinese": "梅利王",
+            "titled": 2015
           },
           {
             "name": "Thiago Pereira",
             "kungFuName": "Moy Fat Lei",
-            "chinese": "梅法利"
+            "chinese": "梅法利",
+            "titled": 2015
           },
           {
             "name": "Cristiano Goldman",
             "kungFuName": "Moy Ke Yeuk",
-            "chinese": "梅騎鑰"
+            "chinese": "梅騎鑰",
+            "titled": 2024
           },
           {
             "name": "Vladimir Anchieta",
             "kungFuName": "Moy Wu Lai",
-            "chinese": "梅護禮"
+            "chinese": "梅護禮",
+            "titled": 2024
           },
           {
             "name": "Thiago Silva",
             "kungFuName": "Moy Chi Yau Si",
             "chinese": "梅知友士",
+            "titled": 2024,
             "link": {
               "title": "kungfu.codes",
               "url": "https://kungfu.codes/"
@@ -374,17 +407,20 @@
           {
             "name": "Claudio Teixeira",
             "kungFuName": "Moy Kat Jo",
-            "chinese": "梅吉祖"
+            "chinese": "梅吉祖",
+            "titled": 2024
           },
           {
             "name": "Carlos Antunes",
             "kungFuName": "Moy Shan Si",
-            "chinese": "梅山士"
+            "chinese": "梅山士",
+            "titled": 2024
           },
           {
             "name": "Guilherme Farias",
             "kungFuName": "Moy Faat Lin",
             "chinese": "梅法蓮",
+            "titled": 2024,
             "link": {
               "title": "kungfu.rio.br",
               "url": "https://kungfu.rio.br/en/"
@@ -393,17 +429,20 @@
           {
             "name": "Pedro Corrêa",
             "kungFuName": "Moy Lei Yat",
-            "chinese": "梅利溢"
+            "chinese": "梅利溢",
+            "titled": 2024
           },
           {
             "name": "Rodrigo Moreira",
             "kungFuName": "Moy Mo Lei",
-            "chinese": "梅磨雷"
+            "chinese": "梅磨雷",
+            "titled": 2024
           },
           {
             "name": "Márcio Lopes",
             "kungFuName": "Moy Si Ou",
-            "chinese": "梅司奧"
+            "chinese": "梅司奧",
+            "titled": 2024
           }
         ]
       }
