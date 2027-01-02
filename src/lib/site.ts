@@ -29,7 +29,8 @@ export type Master = {
   name: string;
   kungFuName: string;
   chinese: string;
-  titled: number;
+  group: string;
+  leads?: boolean;
   link?: { title: string; url: string };
 };
 
@@ -89,6 +90,7 @@ export const ui = {
     readBio: "Conheça a trajetória",
     lineage: "A genealogia da Linhagem Moy Yat",
     lineageAll: "Ver a genealogia completa",
+    leads: (name: string, already = false) => `${already ? "Liderada" : "A ser liderada"} pelo Mestre ${name}`,
     generation: (n: number) => `${n}ª geração`,
     join: "Faça parte da Família Moy Jo Lei Ou",
     joinText: "Torne-se um artista marcial hoje.",
@@ -163,6 +165,7 @@ export const ui = {
     readBio: "Read his story",
     lineage: "The genealogy of the Moy Yat Lineage",
     lineageAll: "See the full genealogy",
+    leads: (name: string, already = false) => `${already ? "Led" : "To be led"} by Master ${name}`,
     generation: (n: number) => `${n}${["th", "st", "nd", "rd"][n] ?? "th"} generation`,
     join: "Be a part of the Moy Jo Lei Ou Family",
     joinText: "Become a martial artist today.",

@@ -169,31 +169,36 @@
         ]
       }
     ],
-    "titled": {
-      "name": "Mestres Titulados",
+    "next": {
+      "title": "Próximas Gerações",
+      "text": "Até 2026, Julio Camacho nomeou onze novas famílias Kung Fu, inaugurando a décima segunda geração. Cada um dos Mestres foi investido com autonomia para sua inequívoca liderança.",
+      "photo": {
+        "photo": "mestres-2024-placas",
+        "caption": "Titulação de 2024, com Leo Imamura e Julio Camacho",
+        "photoAlt": "Leo Imamura, Julio Camacho e os nove Mestres titulados em 2024, que seguram placas"
+      },
       "groups": [
         {
-          "year": 2015,
-          "text": "Em 2015, Julio Camacho titulou os primeiros Mestres de 12ª geração na América Latina:"
+          "id": "2015",
+          "title": "2015",
+          "photos": [
+            {
+              "photo": "moy-lei-wong",
+              "caption": "Moy Lei Wong, 2015"
+            },
+            {
+              "photo": "moy-fat-lei",
+              "caption": "Moy Fat Lei, 2015"
+            }
+          ]
         },
         {
-          "year": 2024,
-          "text": "Em 2024, titulou mais nove Mestres:"
-        }
-      ],
-      "photos": [
-        {
-          "photo": "mestres-2024-placas",
-          "caption": "Titulação de 2024, com Leo Imamura e Julio Camacho",
-          "photoAlt": "Leo Imamura, Julio Camacho e os nove Mestres titulados em 2024, que seguram placas"
+          "id": "2024-us",
+          "title": "2024, Estados Unidos"
         },
         {
-          "photo": "moy-lei-wong",
-          "caption": "Moy Lei Wong, 2015"
-        },
-        {
-          "photo": "moy-fat-lei",
-          "caption": "Moy Fat Lei, 2015"
+          "id": "2024-br",
+          "title": "2024, Brasil"
         }
       ]
     }
@@ -377,31 +382,34 @@
             "name": "Leonardo Reis",
             "kungFuName": "Moy Lei Wong",
             "chinese": "梅利王",
-            "titled": 2015
+            "group": "2015"
           },
           {
             "name": "Thiago Pereira",
             "kungFuName": "Moy Fat Lei",
             "chinese": "梅法利",
-            "titled": 2015
+            "group": "2015",
+            "leads": true
           },
           {
             "name": "Cristiano Goldman",
             "kungFuName": "Moy Ke Yeuk",
             "chinese": "梅騎鑰",
-            "titled": 2024
+            "group": "2024-us",
+            "leads": true
           },
           {
             "name": "Vladimir Anchieta",
             "kungFuName": "Moy Wu Lai",
             "chinese": "梅護禮",
-            "titled": 2024
+            "group": "2024-br"
           },
           {
             "name": "Thiago Silva",
             "kungFuName": "Moy Chi Yau Si",
             "chinese": "梅知友士",
-            "titled": 2024,
+            "group": "2024-us",
+            "leads": true,
             "link": {
               "title": "codigoskungfu.com",
               "url": "https://codigoskungfu.com/"
@@ -411,19 +419,19 @@
             "name": "Claudio Teixeira",
             "kungFuName": "Moy Kat Jo",
             "chinese": "梅吉祖",
-            "titled": 2024
+            "group": "2024-us"
           },
           {
             "name": "Carlos Antunes",
             "kungFuName": "Moy Shan Si",
             "chinese": "梅山士",
-            "titled": 2024
+            "group": "2024-us"
           },
           {
             "name": "Guilherme Farias",
             "kungFuName": "Moy Faat Lin",
             "chinese": "梅法蓮",
-            "titled": 2024,
+            "group": "2024-br",
             "link": {
               "title": "kungfu.rio.br",
               "url": "https://kungfu.rio.br/"
@@ -433,19 +441,19 @@
             "name": "Pedro Corrêa",
             "kungFuName": "Moy Lei Yat",
             "chinese": "梅利溢",
-            "titled": 2024
+            "group": "2024-us"
           },
           {
             "name": "Rodrigo Moreira",
             "kungFuName": "Moy Mo Lei",
             "chinese": "梅磨雷",
-            "titled": 2024
+            "group": "2024-br"
           },
           {
             "name": "Márcio Lopes",
             "kungFuName": "Moy Si Ou",
             "chinese": "梅司奧",
-            "titled": 2024
+            "group": "2024-br"
           }
         ]
       }
