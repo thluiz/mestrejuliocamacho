@@ -336,7 +336,70 @@
         "In 2021, with the pandemic, the Special Remote Access Unit gains strength as an online transmission center for the members of the Moy Jo Lei Ou Clan and the general public who are not physically present in the same environment.",
         "In 2022, the Immersions in Kung Fu Life begin, in which members of the Moy Jo Lei Ou Clan share daily life with Senior Master Julio Camacho in Florida.",
         "In 2024, the Moy Jo Lei Ou Clan gains nine new Masters: Cristiano Goldman “Moy Ke Yeuk”, Thiago Silva “Moy Chi Yau Si”, Claudio Teixeira “Moy Kat Jo”, Carlos Antunes “Moy Shan Si” and Pedro Corrêa “Moy Lei Yat”, appointed leaders of Kung Fu Families in the United States, along with Vladimir Anchieta “Moy Wu Lai”, Guilherme Farias “Moy Faat Lin”, Rodrigo Moreira “Moy Mo Lei” and Márcio Lopes “Moy Si Ou”, appointed in Brazil."
-      ]
+      ],
+      "masters": {
+        "photo": "mestres-2024",
+        "photoAlt": "Grand Master Leo Imamura, Senior Master Julio Camacho and the eleven Masters of the Moy Jo Lei Ou Clan at the titling of December 2024",
+        "caption": "Grand Master Leo Imamura, Senior Master Julio Camacho and the eleven Masters of the Moy Jo Lei Ou Clan, December 2024",
+        "people": [
+          {
+            "name": "Leonardo Santos dos Reis",
+            "kungFuName": "Moy Lei Wong"
+          },
+          {
+            "name": "Thiago Pereira da Silva",
+            "kungFuName": "Moy Fat Lei"
+          },
+          {
+            "name": "Cristiano Goldman",
+            "kungFuName": "Moy Ke Yeuk",
+            "link": {
+              "label": "Méier Branch",
+              "url": "/en/centers/#meier"
+            }
+          },
+          {
+            "name": "Thiago Silva",
+            "kungFuName": "Moy Chi Yau Si",
+            "link": {
+              "label": "kungfu.codes",
+              "url": "https://kungfu.codes/"
+            }
+          },
+          {
+            "name": "Claudio Teixeira",
+            "kungFuName": "Moy Kat Jo"
+          },
+          {
+            "name": "Carlos Antunes",
+            "kungFuName": "Moy Shan Si"
+          },
+          {
+            "name": "Pedro Corrêa",
+            "kungFuName": "Moy Lei Yat"
+          },
+          {
+            "name": "Vladimir Anchieta",
+            "kungFuName": "Moy Wu Lai"
+          },
+          {
+            "name": "Guilherme Farias",
+            "kungFuName": "Moy Faat Lin",
+            "link": {
+              "label": "kungfu.rio.br",
+              "url": "https://kungfu.rio.br/en/"
+            }
+          },
+          {
+            "name": "Rodrigo Moreira",
+            "kungFuName": "Moy Mo Lei"
+          },
+          {
+            "name": "Márcio Lopes",
+            "kungFuName": "Moy Si Ou"
+          }
+        ]
+      }
     }
   ],
   "vingtsun": [

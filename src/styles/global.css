@@ -96,6 +96,9 @@ figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--soft); }
 .stack h2 { margin: 10px 0 0; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .pair img { aspect-ratio: 3 / 2; object-fit: cover; }
+.masters { list-style: none; margin: 8px 0 0; padding: 0; font-size: 0.9rem; color: var(--soft); }
+.masters li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; min-height: 28px; }
+.masters .link { min-height: 28px; }
 .timeline { list-style: none; margin: 0; padding: 0; }
 .timeline li { display: grid; grid-template-columns: 110px 1fr; gap: 20px; padding: 20px 0; border-top: 1px solid var(--rule); }
 .timeline b { font-size: 1.7rem; line-height: 1.15; font-weight: 640; font-stretch: 112%; color: var(--accent); font-variant-numeric: tabular-nums; }

@@ -18,6 +18,12 @@ const [s] = content[lang].family;
     <div class="stack">
       <Photo name="family-2020" alt={c.group} />
       <div class="pair"><Photo name="moy-lei-wong" alt="Moy Lei Wong" caption /><Photo name="moy-fat-lei" alt="Moy Fat Lei" caption /></div>
+      <div>
+        <Photo name={s.masters.photo} alt={s.masters.photoAlt} caption={s.masters.caption} />
+        <ul class="masters">
+          {s.masters.people.map((m) => <li>{m.name}, {m.kungFuName}{m.link && <a class="link" href={m.link.url} rel="noopener">{m.link.label}</a>}</li>)}
+        </ul>
+      </div>
     </div>
   </section>
   <Join lang={lang} />
