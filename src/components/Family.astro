@@ -17,11 +17,13 @@ const [s] = content[lang].family;
     <Timeline items={s.body.slice(1)} />
     <div class="stack">
       <Photo name="family-2020" alt={c.group} />
-      <div class="pair"><Photo name="moy-lei-wong" alt="Moy Lei Wong" caption /><Photo name="moy-fat-lei" alt="Moy Fat Lei" caption /></div>
       <div>
         <Photo name={s.masters.photo} alt={s.masters.photoAlt} caption={s.masters.caption} />
         <ul class="masters">
-          {s.masters.people.map((m) => <li>{m.name}, {m.kungFuName}{m.link && <a class="link" href={m.link.url} rel="noopener">{m.link.label}</a>}</li>)}
+          {s.masters.people.map((m) => {
+            const line = <>{m.name}, {m.kungFuName}&nbsp;- <span lang="zh-Hant">{m.chinese}</span></>;
+            return <li>{m.link ? <a href={m.link.url} title={m.link.title} rel="noopener">{line}</a> : line}</li>;
+          })}
         </ul>
       </div>
     </div>

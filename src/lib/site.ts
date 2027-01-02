@@ -56,8 +56,8 @@ export const whatsapp = "351937643301";
 // The phone of a center is also its WhatsApp, in the button and in the form.
 export const centerWhatsapp = (c: Center) => c.phone?.replace(/\D/g, "") || whatsapp;
 export const social = {
-  Instagram: "https://www.instagram.com/myvtmi.im/",
-  Facebook: "https://www.facebook.com/myvtmi.im",
+  Instagram: "https://www.instagram.com/institutojuliocamacho",
+  Facebook: "https://www.facebook.com/institutojuliocamacho",
 };
 
 export const ui = {

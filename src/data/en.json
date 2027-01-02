@@ -344,59 +344,66 @@
         "people": [
           {
             "name": "Leonardo Santos dos Reis",
-            "kungFuName": "Moy Lei Wong"
+            "kungFuName": "Moy Lei Wong",
+            "chinese": "梅利王"
           },
           {
             "name": "Thiago Pereira da Silva",
-            "kungFuName": "Moy Fat Lei"
+            "kungFuName": "Moy Fat Lei",
+            "chinese": "梅法利"
           },
           {
             "name": "Cristiano Goldman",
             "kungFuName": "Moy Ke Yeuk",
-            "link": {
-              "label": "Méier Branch",
-              "url": "/en/centers/#meier"
-            }
+            "chinese": "梅騎鑰"
+          },
+          {
+            "name": "Vladimir Anchieta",
+            "kungFuName": "Moy Wu Lai",
+            "chinese": "梅護禮"
           },
           {
             "name": "Thiago Silva",
             "kungFuName": "Moy Chi Yau Si",
+            "chinese": "梅知友士",
             "link": {
-              "label": "kungfu.codes",
+              "title": "kungfu.codes",
               "url": "https://kungfu.codes/"
             }
           },
           {
             "name": "Claudio Teixeira",
-            "kungFuName": "Moy Kat Jo"
+            "kungFuName": "Moy Kat Jo",
+            "chinese": "梅吉祖"
           },
           {
             "name": "Carlos Antunes",
-            "kungFuName": "Moy Shan Si"
-          },
-          {
-            "name": "Pedro Corrêa",
-            "kungFuName": "Moy Lei Yat"
-          },
-          {
-            "name": "Vladimir Anchieta",
-            "kungFuName": "Moy Wu Lai"
+            "kungFuName": "Moy Shan Si",
+            "chinese": "梅山士"
           },
           {
             "name": "Guilherme Farias",
             "kungFuName": "Moy Faat Lin",
+            "chinese": "梅法蓮",
             "link": {
-              "label": "kungfu.rio.br",
+              "title": "kungfu.rio.br",
               "url": "https://kungfu.rio.br/en/"
             }
           },
           {
+            "name": "Pedro Corrêa",
+            "kungFuName": "Moy Lei Yat",
+            "chinese": "梅利溢"
+          },
+          {
             "name": "Rodrigo Moreira",
-            "kungFuName": "Moy Mo Lei"
+            "kungFuName": "Moy Mo Lei",
+            "chinese": "梅磨雷"
           },
           {
             "name": "Márcio Lopes",
-            "kungFuName": "Moy Si Ou"
+            "kungFuName": "Moy Si Ou",
+            "chinese": "梅司奧"
           }
         ]
       }
