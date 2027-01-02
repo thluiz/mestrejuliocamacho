@@ -354,7 +354,8 @@
             "name": "Cristiano Goldman",
             "kungFuName": "Moy Ke Yeuk",
             "link": {
-              "label": "Centro de Transmissão Méier, RJ, Brasil",
+              "label": "Méier, Rio de Janeiro, Brasil",
+              "title": "Centro de Transmissão Méier",
               "url": "/os-centros/#meier"
             }
           },
@@ -366,7 +367,8 @@
             "name": "Thiago Silva",
             "kungFuName": "Moy Chi Yau Si",
             "link": {
-              "label": "Centro de Transmissão Porto, Norte, Portugal",
+              "label": "Porto, Norte, Portugal",
+              "title": "codigoskungfu.com",
               "url": "https://codigoskungfu.com/"
             }
           },
@@ -382,7 +384,8 @@
             "name": "Guilherme Farias",
             "kungFuName": "Moy Faat Lin",
             "link": {
-              "label": "Centro de Transmissão Barra, RJ, Brasil",
+              "label": "Barra da Tijuca, Rio de Janeiro, Brasil",
+              "title": "kungfu.rio.br",
               "url": "https://kungfu.rio.br/"
             }
           },

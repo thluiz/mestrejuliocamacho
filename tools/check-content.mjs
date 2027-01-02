@@ -37,6 +37,7 @@ if (String(people(pt)) !== String(people(en))) fail("family[0].masters: people d
 for (const [lang, d] of [["pt", pt], ["en", en]]) {
   if (!existsSync(`src/assets/photos/${masters(d).photo}.jpg`)) fail(`family[0].masters (${lang}): photo ${masters(d).photo}.jpg not found`);
   for (const { name, link } of masters(d).people) {
+    for (const key of ["label", "title", "url"]) if (link && !link[key]) fail(`family[0].masters (${lang}): link of ${name} has no ${key}`);
     const anchor = link?.url.startsWith("/") && link.url.split("#")[1];
     if (anchor && !d.centers.some((c) => c.id === anchor)) fail(`family[0].masters (${lang}): ${name} links to unknown center "${anchor}"`);
   }

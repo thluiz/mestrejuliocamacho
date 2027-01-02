@@ -354,7 +354,8 @@
             "name": "Cristiano Goldman",
             "kungFuName": "Moy Ke Yeuk",
             "link": {
-              "label": "Méier Branch, RJ, Brazil",
+              "label": "Méier, Rio de Janeiro, Brazil",
+              "title": "Méier Branch",
               "url": "/en/centers/#meier"
             }
           },
@@ -366,7 +367,8 @@
             "name": "Thiago Silva",
             "kungFuName": "Moy Chi Yau Si",
             "link": {
-              "label": "Porto Branch, Norte, Portugal",
+              "label": "Porto, Norte, Portugal",
+              "title": "kungfu.codes",
               "url": "https://kungfu.codes/"
             }
           },
@@ -382,7 +384,8 @@
             "name": "Guilherme Farias",
             "kungFuName": "Moy Faat Lin",
             "link": {
-              "label": "Barra Branch, RJ, Brazil",
+              "label": "Barra da Tijuca, Rio de Janeiro, Brazil",
+              "title": "kungfu.rio.br",
               "url": "https://kungfu.rio.br/en/"
             }
           },
