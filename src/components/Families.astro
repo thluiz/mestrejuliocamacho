@@ -1,0 +1,11 @@
+---
+// Families of the 12th generation: name, characters and who leads or will lead each one. The name is a link for who has a website.
+import { ui, type Lang, type Master } from "../lib/site";
+const { people, lang } = Astro.props as { people: Master[]; lang: Lang };
+---
+<ul class="families">
+  {people.map((m) => {
+    const name = <>{m.kungFuName}&nbsp;- <span lang="zh-Hant">{m.chinese}</span></>;
+    return <li><strong>{m.link ? <a href={m.link.url} title={m.link.title} rel="noopener">{name}</a> : name}</strong> <span>{ui[lang].leads(m.name, m.leads)}</span></li>;
+  })}
+</ul>

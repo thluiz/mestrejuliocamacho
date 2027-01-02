@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import Photo from "./Photo.astro";
 import Mark from "./Mark.astro";
 import Join from "./Join.astro";
-import Masters from "./Masters.astro";
+import Families from "./Families.astro";
 import { content, mastersOf, ui, type Lang } from "../lib/site";
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
@@ -34,13 +34,13 @@ const together: Record<number, [string, string]> = { 9: ["ipman-moyyat", t.capti
     <div class="band">
       <header><h2>{next.title}</h2><p class="lead">{next.text}</p></header>
       <div class="row">
-        <div><h3>{first.title}</h3><p>{first.text}</p><Masters people={membersOf(first.id)} /></div>
+        <div><h3>{first.title}</h3><p>{first.text}</p><Families people={membersOf(first.id)} lang={lang} /></div>
         {first.photos?.map((p) => <Photo name={p.photo} alt={p.caption} caption sizes="(max-width: 800px) 46vw, 284px" />)}
       </div>
       <div class="row">
         <Photo name={next.photo.photo} alt={next.photo.photoAlt} caption={next.photo.caption} sizes="(max-width: 800px) 92vw, 840px" />
         <div class="groups">
-          {latest.map((g) => <div><h3>{g.title}</h3><p>{g.text}</p><Masters people={membersOf(g.id)} /></div>)}
+          {latest.map((g) => <div><h3>{g.title}</h3><p>{g.text}</p><Families people={membersOf(g.id)} lang={lang} /></div>)}
         </div>
       </div>
     </div>

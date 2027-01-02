@@ -124,12 +124,19 @@ figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--soft); }
 .next .row + .row { margin-top: 40px; }
 .next .row + .row > figure { grid-column: span 2; }
 .next .row:nth-of-type(1) img { width: 284px; aspect-ratio: 335 / 218; object-fit: cover; } /* small files: never enlarged */
-.next .groups { display: grid; gap: clamp(32px, 4vw, 56px); }
+.next .groups { display: grid; gap: 36px clamp(24px, 3vw, 40px); }
 .next h3 { margin: 0 0 4px; font-size: 1.5rem; font-weight: 640; font-stretch: 112%; line-height: 1.15; }
 .next .row p { margin: 0; }
-.next .masters { font-size: clamp(0.9rem, 1.2vw, 1rem); color: #fff; }
-.next .masters a { text-decoration-thickness: 1px; text-decoration-color: #ffffff8c; }
-.next .masters a:hover { text-decoration-color: currentColor; }
+.families { list-style: none; margin: 10px 0 0; padding: 0; }
+.families li { padding: 5px 0; line-height: 1.35; }
+.families strong { display: block; font-size: 1.1rem; font-weight: 620; }
+.families strong + span { font-size: 0.95rem; color: var(--soft); }
+.families a { text-decoration-thickness: 1px; text-decoration-color: #ffffff8c; }
+.families a:hover { text-decoration-color: currentColor; }
+@media (max-width: 1100px) {
+  .next .row + .row > figure, .next .groups { grid-column: 1 / -1; }
+  .next .groups { grid-template-columns: 1fr 1fr; }
+}
 
 .index ul { display: flex; flex-wrap: wrap; gap: 0 28px; list-style: none; margin: 0; padding: 0; }
 @media (prefers-reduced-motion: no-preference) { html:has(.index) { scroll-behavior: smooth; } }
@@ -183,10 +190,10 @@ form .btn { justify-self: start; margin-top: 16px; }
   .line > li:not(:last-child)::before { display: none; }
   .line .who { width: 168px; }
   .next .row { grid-template-columns: 1fr 1fr; gap: 28px 16px; }
-  .next .masters { font-size: 1rem; }
-  .next .row > div, .next .row + .row > figure { grid-column: 1 / -1; }
+  .next .row > div { grid-column: 1 / -1; }
   .timeline li { grid-template-columns: 1fr; gap: 4px; }
   .emblem { width: 168px; height: 168px; }
 }
+@media (max-width: 600px) { .next .groups { grid-template-columns: 1fr; } }
 @media (max-width: 680px) { .foot { grid-template-columns: 1fr; gap: 20px; padding-top: 48px; } }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }

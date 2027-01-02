@@ -391,13 +391,15 @@
             "name": "Thiago Pereira",
             "kungFuName": "Moy Fat Lei",
             "chinese": "梅法利",
-            "group": "2015"
+            "group": "2015",
+            "leads": true
           },
           {
             "name": "Cristiano Goldman",
             "kungFuName": "Moy Ke Yeuk",
             "chinese": "梅騎鑰",
-            "group": "2024-us"
+            "group": "2024-us",
+            "leads": true
           },
           {
             "name": "Vladimir Anchieta",
@@ -410,6 +412,7 @@
             "kungFuName": "Moy Chi Yau Si",
             "chinese": "梅知友士",
             "group": "2024-us",
+            "leads": true,
             "link": {
               "title": "codigoskungfu.com",
               "url": "https://codigoskungfu.com/"
