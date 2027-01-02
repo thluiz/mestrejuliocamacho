@@ -62,7 +62,7 @@ for (const [lang, d] of [["pt", pt], ["en", en]]) {
 }
 for (const c of pt.centers) {
   const other = en.centers.find((x) => x.id === c.id);
-  for (const key of ["phone", "email", "photo"]) if (other && c[key] !== other[key]) fail(`centers ${c.id}: ${key} differs between pt and en`);
+  for (const key of ["phone", "email", "photo", "footer"]) if (other && c[key] !== other[key]) fail(`centers ${c.id}: ${key} differs between pt and en`);
   for (const key of ["name", "chinese"]) if (other && c.family?.[key] !== other.family?.[key]) fail(`centers ${c.id}: family ${key} differs between pt and en`);
 }
 
