@@ -32,12 +32,13 @@ for (const [name, pick] of [["about[2]", (d) => d.about[2].body], ["family[0]", 
 
 // Masters of the Clan, on the Family page: same people in both languages, existing photo and complete links.
 const masters = (d) => d.family[0].masters;
-const people = (d) => masters(d).people.map((m) => `${m.name}, ${m.kungFuName}${m.place ? " (place)" : ""}${m.link ? " (link)" : ""}`);
+const people = (d) => masters(d).people.map((m) => `${m.name}, ${m.kungFuName} ${m.chinese}${m.link ? " (link)" : ""}`);
 if (String(people(pt)) !== String(people(en))) fail("family[0].masters: people differ between pt and en");
 for (const [lang, d] of [["pt", pt], ["en", en]]) {
   if (!existsSync(`src/assets/photos/${masters(d).photo}.jpg`)) fail(`family[0].masters (${lang}): photo ${masters(d).photo}.jpg not found`);
-  for (const { name, place, link } of masters(d).people) {
-    if (link && !(place && link.title && link.url)) fail(`family[0].masters (${lang}): link of ${name} needs place, title and url`);
+  for (const { name, chinese, link } of masters(d).people) {
+    if (!chinese) fail(`family[0].masters (${lang}): ${name} has no chinese`);
+    if (link && !(link.title && link.url)) fail(`family[0].masters (${lang}): link of ${name} needs title and url`);
   }
 }
 

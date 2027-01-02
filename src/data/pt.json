@@ -344,25 +344,28 @@
         "people": [
           {
             "name": "Leonardo Santos dos Reis",
-            "kungFuName": "Moy Lei Wong"
+            "kungFuName": "Moy Lei Wong",
+            "chinese": "梅利王"
           },
           {
             "name": "Thiago Pereira da Silva",
-            "kungFuName": "Moy Fat Lei"
+            "kungFuName": "Moy Fat Lei",
+            "chinese": "梅法利"
           },
           {
             "name": "Cristiano Goldman",
             "kungFuName": "Moy Ke Yeuk",
-            "place": "Méier, Rio de Janeiro, Brasil"
+            "chinese": "梅騎鑰"
           },
           {
             "name": "Vladimir Anchieta",
-            "kungFuName": "Moy Wu Lai"
+            "kungFuName": "Moy Wu Lai",
+            "chinese": "梅護禮"
           },
           {
             "name": "Thiago Silva",
             "kungFuName": "Moy Chi Yau Si",
-            "place": "Porto, Norte, Portugal",
+            "chinese": "梅知友士",
             "link": {
               "title": "codigoskungfu.com",
               "url": "https://codigoskungfu.com/"
@@ -370,16 +373,18 @@
           },
           {
             "name": "Claudio Teixeira",
-            "kungFuName": "Moy Kat Jo"
+            "kungFuName": "Moy Kat Jo",
+            "chinese": "梅吉祖"
           },
           {
             "name": "Carlos Antunes",
-            "kungFuName": "Moy Shan Si"
+            "kungFuName": "Moy Shan Si",
+            "chinese": "梅山士"
           },
           {
             "name": "Guilherme Farias",
             "kungFuName": "Moy Faat Lin",
-            "place": "Barra da Tijuca, Rio de Janeiro, Brasil",
+            "chinese": "梅法蓮",
             "link": {
               "title": "kungfu.rio.br",
               "url": "https://kungfu.rio.br/"
@@ -387,15 +392,18 @@
           },
           {
             "name": "Pedro Corrêa",
-            "kungFuName": "Moy Lei Yat"
+            "kungFuName": "Moy Lei Yat",
+            "chinese": "梅利溢"
           },
           {
             "name": "Rodrigo Moreira",
-            "kungFuName": "Moy Mo Lei"
+            "kungFuName": "Moy Mo Lei",
+            "chinese": "梅磨雷"
           },
           {
             "name": "Márcio Lopes",
-            "kungFuName": "Moy Si Ou"
+            "kungFuName": "Moy Si Ou",
+            "chinese": "梅司奧"
           }
         ]
       }

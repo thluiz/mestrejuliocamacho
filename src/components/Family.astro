@@ -20,7 +20,10 @@ const [s] = content[lang].family;
       <div>
         <Photo name={s.masters.photo} alt={s.masters.photoAlt} caption={s.masters.caption} />
         <ul class="masters">
-          {s.masters.people.map((m) => <li>{m.name}, {m.kungFuName} {m.link ? <a class="place" href={m.link.url} title={m.link.title} rel="noopener">{m.place}</a> : m.place && <span class="place">{m.place}</span>}</li>)}
+          {s.masters.people.map((m) => {
+            const line = <>{m.name}, {m.kungFuName}&nbsp;- <span lang="zh-Hant">{m.chinese}</span></>;
+            return <li>{m.link ? <a href={m.link.url} title={m.link.title} rel="noopener">{line}</a> : line}</li>;
+          })}
         </ul>
       </div>
     </div>
