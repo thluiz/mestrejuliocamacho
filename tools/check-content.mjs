@@ -32,22 +32,23 @@ for (const [name, pick] of [["about[2]", (d) => d.about[2].body], ["family[0]", 
 
 // Masters of the Clan, on the Family page: same people in both languages, existing photo and complete links.
 const masters = (d) => d.family[0].masters;
-const people = (d) => masters(d).people.map((m) => `${m.name}, ${m.kungFuName} ${m.chinese} ${m.titled}${m.link ? " (link)" : ""}`);
+const people = (d) => masters(d).people.map((m) => `${m.name}, ${m.kungFuName} ${m.chinese} ${m.group}${m.link ? " (link)" : ""}`);
 if (String(people(pt)) !== String(people(en))) fail("family[0].masters: people differ between pt and en");
 for (const [lang, d] of [["pt", pt], ["en", en]]) {
   if (!existsSync(`src/assets/photos/${masters(d).photo}.jpg`)) fail(`family[0].masters (${lang}): photo ${masters(d).photo}.jpg not found`);
-  for (const { name, chinese, titled, link } of masters(d).people) {
+  for (const { name, chinese, group, link } of masters(d).people) {
     if (!chinese) fail(`family[0].masters (${lang}): ${name} has no chinese`);
-    if (!d.genealogy.titled.groups.some((g) => g.year === titled)) fail(`family[0].masters (${lang}): ${name} is not in any group of genealogy.titled`);
+    if (!d.genealogy.next.groups.some((g) => g.id === group)) fail(`family[0].masters (${lang}): ${name} is not in any group of genealogy.next`);
     if (link && !(link.title && link.url)) fail(`family[0].masters (${lang}): link of ${name} needs title and url`);
   }
 }
 
 const generations = (d) => d.genealogy.generations.map((g) => g.n);
 if (String(generations(pt)) !== String(generations(en))) fail("genealogy: generations differ between pt and en");
-const titled = (d) => [...d.genealogy.titled.groups.map((g) => g.year), ...d.genealogy.titled.photos.map((p) => p.photo)];
-if (String(titled(pt)) !== String(titled(en))) fail("genealogy.titled: years or photos differ between pt and en");
-for (const { photo } of pt.genealogy.titled.photos) if (!existsSync(`src/assets/photos/${photo}.jpg`)) fail(`genealogy.titled: photo ${photo}.jpg not found`);
+const nextPhotos = (d) => [d.genealogy.next.photo, ...d.genealogy.next.groups.flatMap((g) => g.photos ?? [])].map((p) => p.photo);
+const next = (d) => [...d.genealogy.next.groups.map((g) => g.id), ...nextPhotos(d)];
+if (String(next(pt)) !== String(next(en))) fail("genealogy.next: groups or photos differ between pt and en");
+for (const photo of nextPhotos(pt)) if (!existsSync(`src/assets/photos/${photo}.jpg`)) fail(`genealogy.next: photo ${photo}.jpg not found`);
 
 // Centers: same ids and order, same facts in both languages.
 const ids = (d) => d.centers.map((c) => c.id);

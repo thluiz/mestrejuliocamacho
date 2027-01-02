@@ -29,7 +29,7 @@ export type Master = {
   name: string;
   kungFuName: string;
   chinese: string;
-  titled: number;
+  group: string;
   link?: { title: string; url: string };
 };
 

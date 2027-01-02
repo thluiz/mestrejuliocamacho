@@ -114,21 +114,22 @@ figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--soft); }
 .line h2 small { display: block; margin-top: 6px; font-size: 0.55em; font-weight: 500; letter-spacing: 0; color: var(--soft); }
 .gen { display: block; margin-bottom: 8px; color: var(--accent); font-weight: 600; }
 .together { margin-top: 28px; max-width: 520px; }
-.together img { max-height: 420px; width: auto; }
+.together img { width: 100%; max-height: 420px; object-fit: contain; object-position: 0 50%; } /* keeps its place before loading, so the anchors land right */
 
-.titled { container-type: inline-size; }
-.titled p { margin-bottom: 0; }
-.titled .masters { margin-bottom: 20px; }
-/* One big photo and two small ones, aligned at the top and at the bottom. The small files are about 300 px wide. */
-.trio { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; }
-.trio img { width: 100%; }
-.trio figure:first-child { grid-column: 1 / -1; }
-.trio figure:not(:first-child) img { aspect-ratio: 335 / 218; object-fit: cover; }
-@container (min-width: 640px) {
-  .trio { grid-template-columns: 2fr 1fr; grid-template-rows: auto 1fr; row-gap: 0; }
-  .trio figure:first-child { grid-area: 1 / 1 / 3 / 2; }
-  .trio figure:last-child { align-self: end; }
-}
+/* The families of the 12th generation: a section of its own, after the line. Three equal columns; the photo of 2024 takes two. */
+.next { --soft: #ffe3de; }
+.next header { margin-bottom: clamp(32px, 4vw, 56px); }
+.next header .lead { margin: 0; max-width: 60ch; text-wrap: balance; }
+.next .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px clamp(24px, 3vw, 40px); align-items: start; padding-top: 32px; border-top: 1px solid #ffffff4d; }
+.next .row + .row { margin-top: 40px; }
+.next .row + .row > figure { grid-column: span 2; }
+.next .row:nth-of-type(1) img { width: 284px; aspect-ratio: 335 / 218; object-fit: cover; } /* small files: never enlarged */
+.next .groups { display: grid; gap: clamp(32px, 4vw, 56px); }
+.next h3 { margin: 0 0 4px; font-size: 1.5rem; font-weight: 640; font-stretch: 112%; line-height: 1.15; }
+.next .row p { margin: 0; }
+.next .masters { font-size: clamp(0.9rem, 1.2vw, 1rem); color: #fff; }
+.next .masters a { text-decoration-thickness: 1px; text-decoration-color: #ffffff8c; }
+.next .masters a:hover { text-decoration-color: currentColor; }
 
 .index ul { display: flex; flex-wrap: wrap; gap: 0 28px; list-style: none; margin: 0; padding: 0; }
 @media (prefers-reduced-motion: no-preference) { html:has(.index) { scroll-behavior: smooth; } }
@@ -181,6 +182,9 @@ form .btn { justify-self: start; margin-top: 16px; }
   .line > li { grid-template-columns: 1fr; gap: 14px; }
   .line > li:not(:last-child)::before { display: none; }
   .line .who { width: 168px; }
+  .next .row { grid-template-columns: 1fr 1fr; gap: 28px 16px; }
+  .next .masters { font-size: 1rem; }
+  .next .row > div, .next .row + .row > figure { grid-column: 1 / -1; }
   .timeline li { grid-template-columns: 1fr; gap: 4px; }
   .emblem { width: 168px; height: 168px; }
 }
