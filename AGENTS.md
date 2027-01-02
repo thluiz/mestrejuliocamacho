@@ -30,7 +30,7 @@ The components in `src/components` decide which photo goes where. Content edits 
 
 The first four-digit year in a paragraph becomes its marker, so write "Em 2023, ..." / "In 2023, ...". Keep entries in chronological order.
 
-**Photo and list of the Masters titled in 2024:** `family[0].masters`. `link` (`label` and `url`) is optional for each person. The list does not say who is where in the photo.
+**Photo and list of the Masters of the Clan (December 2024):** `family[0].masters`. `link` (`label` and `url`) is optional for each person. The list does not say who is where in the photo.
 
 **Centers:** the `centers` list. The page, the contact form and the contact emails all read from it, in this order.
 

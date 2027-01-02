@@ -30,7 +30,7 @@ for (const [name, pick] of [["about[2]", (d) => d.about[2].body], ["family[0]", 
   if (String(years.pt) !== String(years.en)) fail(`${name}: years differ, pt ${years.pt} / en ${years.en}`);
 }
 
-// New Masters of the Family: same people in both languages, existing photo and center anchors.
+// Masters of the Clan, on the Family page: same people in both languages, existing photo and center anchors.
 const masters = (d) => d.family[0].masters;
 const people = (d) => masters(d).people.map((m) => `${m.name}, ${m.kungFuName}${m.link ? " (link)" : ""}`);
 if (String(people(pt)) !== String(people(en))) fail("family[0].masters: people differ between pt and en");

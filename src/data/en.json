@@ -339,9 +339,17 @@
       ],
       "masters": {
         "photo": "mestres-2024",
-        "photoAlt": "Senior Master Julio Camacho with the nine new Masters of the Moy Jo Lei Ou Clan at the titling of December 2024",
-        "caption": "Titling of the nine new Masters, December 2024",
+        "photoAlt": "Grand Master Leo Imamura, Senior Master Julio Camacho and the eleven Masters of the Moy Jo Lei Ou Clan at the titling of December 2024",
+        "caption": "Grand Master Leo Imamura, Senior Master Julio Camacho and the eleven Masters of the Moy Jo Lei Ou Clan, December 2024",
         "people": [
+          {
+            "name": "Leonardo Santos dos Reis",
+            "kungFuName": "Moy Lei Wong"
+          },
+          {
+            "name": "Thiago Pereira da Silva",
+            "kungFuName": "Moy Fat Lei"
+          },
           {
             "name": "Cristiano Goldman",
             "kungFuName": "Moy Ke Yeuk",
