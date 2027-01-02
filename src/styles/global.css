@@ -91,6 +91,8 @@ figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--soft); }
 .gallery { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 18px; margin-top: 40px; }
 .gallery img { width: 100%; height: clamp(220px, 30vw, 400px); object-fit: cover; object-position: 50% 30%; }
 .story { align-items: start; grid-template-columns: 1.35fr 1fr; }
+.story > figure { grid-column: 1 / -1; }
+.story > figure img { max-height: none; } /* the whole group */
 .stack { display: grid; gap: 26px; align-content: start; }
 .stack img { width: 100%; }
 .stack h2 { margin: 10px 0 0; }

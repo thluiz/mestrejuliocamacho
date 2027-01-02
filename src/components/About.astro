@@ -24,7 +24,8 @@ const [intro, disciple, master] = content[lang].about;
   </section>
   <section class="band split story">
     <div><h2>{master.title}</h2><Timeline items={master.body} /></div>
-    <div class="stack"><Photo name="portrait-smile" alt={c.smile} /><Photo name="fifty-years" alt={c.fifty} caption /><Photo name="fifty-five-years" alt={c.fiftyFive} caption /></div>
+    <div class="stack"><Photo name="portrait-smile" alt={c.smile} /><Photo name="fifty-years" alt={c.fifty} caption /><Photo name="fifty-five-years-cake" alt={c.fiftyFiveCake} caption={c.fiftyFive} /></div>
+    <Photo name="fifty-five-years" alt={c.fiftyFiveGroup} caption sizes="(max-width: 1390px) 92vw, 1280px" />
   </section>
   <Join lang={lang} />
 </Base>
