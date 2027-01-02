@@ -38,10 +38,10 @@ const together: Record<number, [string, string]> = { 9: ["ipman-moyyat", t.capti
         {first.photos?.map((p) => <Photo name={p.photo} alt={p.caption} caption sizes="(max-width: 800px) 46vw, 284px" />)}
       </div>
       <div class="row">
-        <Photo name={next.photo.photo} alt={next.photo.photoAlt} caption={next.photo.caption} sizes="(max-width: 800px) 92vw, 840px" />
         <div class="groups">
           {latest.map((g) => <div><h3>{g.title}</h3><Families people={membersOf(g.id)} lang={lang} /></div>)}
         </div>
+        <Photo name={next.photo.photo} alt={next.photo.photoAlt} caption={next.photo.caption} sizes="(max-width: 800px) 92vw, 840px" />
       </div>
     </div>
   </section>
