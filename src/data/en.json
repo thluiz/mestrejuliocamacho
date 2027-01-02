@@ -175,6 +175,7 @@
       "id": "barra",
       "name": "Barra da Tijuca Branch",
       "shortName": "Barra da Tijuca",
+      "footer": true,
       "subtitle": "kungfu.rio.br",
       "about": [
         "Located in the West Zone of Rio de Janeiro, the Barra da Tijuca Branch is the headquarters of the Moy Jo Lei Ou Clan and serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
@@ -197,6 +198,7 @@
       "id": "meier",
       "name": "Méier Branch",
       "shortName": "Méier",
+      "footer": true,
       "about": [
         "The Méier Branch belongs to the Moy Ke Yeuk Family, affiliated with the Instituto Julio Camacho, and serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."
       ],
@@ -219,6 +221,7 @@
       "id": "porto",
       "name": "Porto Branch",
       "shortName": "Porto",
+      "footer": true,
       "subtitle": "Códigos Kung Fu",
       "about": [
         "The Porto Branch serves as a transmission center for the general public, regular members and lifelong members of the Moy Jo Lei Ou Clan."

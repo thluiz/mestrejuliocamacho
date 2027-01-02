@@ -8,6 +8,7 @@ export type Center = {
   id: string;
   name: string;
   shortName: string;
+  footer?: boolean;
   subtitle?: string;
   place: string;
   about: string[];
@@ -55,6 +56,8 @@ export const paths: Record<Lang, Record<PageKey, string>> = {
 export const whatsapp = "351937643301";
 // The phone of a center is also its WhatsApp, in the button and in the form.
 export const centerWhatsapp = (c: Center) => c.phone?.replace(/\D/g, "") || whatsapp;
+// Line of a center in the footer: "Méier, Rio de Janeiro", "Porto, Norte, Portugal".
+export const footerPlace = (c: Center) => `${c.shortName}, ${c.place.replace(/, (Brasil|Brazil)$/, "")}`;
 export const social = {
   Instagram: "https://www.instagram.com/institutojuliocamacho",
   Facebook: "https://www.facebook.com/institutojuliocamacho",
@@ -95,6 +98,7 @@ export const ui = {
     phone: "Telefone",
     email: "Email",
     map: "Ver no mapa",
+    footerCenters: "Centros de Transmissão",
     centersIndex: "Centros nesta página",
     centersTitle: "Centros de Transmissão da Família Moy Jo Lei Ou",
     vtTitle: "A arte marcial para a luta do dia a dia",
@@ -168,6 +172,7 @@ export const ui = {
     phone: "Phone",
     email: "Email",
     map: "View on map",
+    footerCenters: "Transmission Centers",
     centersIndex: "Centers on this page",
     centersTitle: "Transmission Centers of the Moy Jo Lei Ou Family",
     vtTitle: "The martial art for the everyday fight",

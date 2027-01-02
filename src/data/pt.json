@@ -175,6 +175,7 @@
       "id": "barra",
       "name": "Centro de Transmissão Barra da Tijuca",
       "shortName": "Barra da Tijuca",
+      "footer": true,
       "subtitle": "kungfu.rio.br",
       "about": [
         "Situado na Zona Oeste do Rio de Janeiro, o Centro de Transmissão Barra da Tijuca é a Sede do Clã Moy Jo Lei Ou e atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
@@ -197,6 +198,7 @@
       "id": "meier",
       "name": "Centro de Transmissão Méier",
       "shortName": "Méier",
+      "footer": true,
       "about": [
         "O Centro de Transmissão Méier é da Família Moy Ke Yeuk, vinculada ao Instituto Julio Camacho, e atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."
       ],
@@ -219,6 +221,7 @@
       "id": "porto",
       "name": "Centro de Transmissão Porto",
       "shortName": "Porto",
+      "footer": true,
       "subtitle": "Códigos Kung Fu",
       "about": [
         "O Centro de Transmissão Porto atende o público geral, membros regulares e membros vitalícios do Clã Moy Jo Lei Ou."

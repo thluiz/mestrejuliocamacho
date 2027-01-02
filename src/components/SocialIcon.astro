@@ -1,0 +1,12 @@
+---
+// Icons of the social networks, drawn here so that nothing is loaded from other sites. The link gives the name.
+import type { social } from "../lib/site";
+const { name } = Astro.props as { name: keyof typeof social };
+---
+<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+  {name === "Instagram" ? (
+    <g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none" /></g>
+  ) : (
+    <path fill="currentColor" d="M14 8.5V6.8c0-.8.3-1.3 1.5-1.3H17V2.6c-.4-.1-1.4-.2-2.4-.2-2.6 0-4.2 1.5-4.2 4.2v1.9H7.6v3.3h2.8v9.8H14v-9.8h2.6l.5-3.3z" />
+  )}
+</svg>
